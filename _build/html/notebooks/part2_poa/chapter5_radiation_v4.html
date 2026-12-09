@@ -1,0 +1,1272 @@
+
+
+<!DOCTYPE html>
+
+
+<html lang="en" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+    <title>Chapter 5 — Radiation &#8212; Earth System Modelling</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=365ca57ee442770a23c6" rel="stylesheet" />
+<link href="../../_static/styles/bootstrap.css?digest=365ca57ee442770a23c6" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=365ca57ee442770a23c6" rel="stylesheet" />
+
+  
+  <link href="../../_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=365ca57ee442770a23c6" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" href="../../_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=365ca57ee442770a23c6" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=365ca57ee442770a23c6" />
+  <script src="../../_static/vendor/fontawesome/6.1.2/js/all.min.js?digest=365ca57ee442770a23c6"></script>
+
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/clipboard.min.js"></script>
+    <script src="../../_static/copybutton.js"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../../_static/togglebutton.js"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="../../_static/design-tabs.js"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
+const thebe_selector = ".thebe,.cell"
+const thebe_selector_input = "pre"
+const thebe_selector_output = ".output, .cell_output"
+</script>
+    <script async="async" src="../../_static/sphinx-thebe.js"></script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/part2_poa/chapter5_radiation_v4';</script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+    Back to top
+  </button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          name="__primary"
+          id="__primary"/>
+  <label class="overlay overlay-primary" for="__primary"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          name="__secondary"
+          id="__secondary"/>
+  <label class="overlay overlay-secondary" for="__secondary"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+  
+    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
+    </nav>
+  
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+  
+
+<a class="navbar-brand logo" href="../../intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Earth System Modelling</p>
+  
+</a></div>
+        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../intro.html">
+                    Atmospheric Physics and Data Analysis
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Thermodynamics</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_radiation.html">Radiative Transfer</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-1"><i class="fa-solid fa-chevron-down"></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../part1_tpa/radn_orbital.html">Orbital variations, insolation, and the ice ages</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../part1_tpa/radn_insolation.html">Insolation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../part1_tpa/radn_radeq.html">Radiative Equilibrium</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../part1_tpa/radn_rce.html">Radiative-Convective Equilibrium</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_climate_sens.html">Climate Feedbacks</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-2"><i class="fa-solid fa-chevron-down"></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../part1_tpa/clim_daisy_world.html">Biogeophysical feedbacks: Daisy World</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../part1_tpa/clim_EBM_0D_ice_feedback.html">Ice albedo feedback in the 0D energy balance model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../part1_tpa/clim_EBM_water_vapor.html">Adding water vapor feedback to the grey model of the atmosphere</a></li>
+</ul>
+</li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Climate Data Analysis</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_clima_data.html">Climate data analysis</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-3"><i class="fa-solid fa-chevron-down"></i></label><ul class="simple">
+</ul>
+</li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</label></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-launch-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Launch interactive content">
+    <i class="fas fa-rocket"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://mybinder.org/v2/gh/adriantompkins/climate-book.git/master?urlpath=tree/notebooks/part2_poa/chapter5_radiation_v4.ipynb" target="_blank"
+   class="btn btn-sm dropdown-item"
+   title="Launch onBinder"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  
+    <img src="../../_static/images/logo_binder.svg">
+  </span>
+<span class="btn__text-container">Binder</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://colab.research.google.com/github/adriantompkins/climate-book.git/blob/master/notebooks/part2_poa/chapter5_radiation_v4.ipynb" target="_blank"
+   class="btn btn-sm dropdown-item"
+   title="Launch onColab"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  
+    <img src="../../_static/images/logo_colab.png">
+  </span>
+<span class="btn__text-container">Colab</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="initThebeSBT()"
+  class="btn btn-sm btn-launch-thebe dropdown-item"
+  title="Launch Thebe"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-play"></i>
+  </span>
+<span class="btn__text-container">Live Code</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/adriantompkins/climate-book.git" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/adriantompkins/climate-book.git/issues/new?title=Issue%20on%20page%20%2Fnotebooks/part2_poa/chapter5_radiation_v4.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../_sources/notebooks/part2_poa/chapter5_radiation_v4.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
+  </button>
+`);
+</script>
+
+<script>
+document.write(`
+  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</label>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Chapter 5 — Radiation</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#radiative-processes">Radiative processes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#definitions-of-the-radiative-field">5.1 Definitions of the radiative field</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#electromagnetic-radiation">Electromagnetic radiation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#electromagnetic-spectrum">Electromagnetic spectrum</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#electro-magnetic-wave">Electro-magnetic wave</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irradiance-f-and-radiant-emittance-e">Irradiance <span class="math notranslate nohighlight">\(F\)</span> and Radiant Emittance <span class="math notranslate nohighlight">\(E\)</span></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solid-angle">5.1.1 Solid angle</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#radiance">Radiance</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irradiance-f-definition">Irradiance <span class="math notranslate nohighlight">\(F\)</span> — Definition</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#isotropic-radiation">Isotropic radiation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#black-body">Black Body</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#planck-function">Planck Function</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">Planck Function</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#wien-s-displacement-law">Wien’s Displacement Law</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stefanboltzmann-law">Stefan–Boltzmann Law</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#kirchhoff-s-law">5.1.2 Kirchhoff’s Law</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#energy-balance-models-of-the-atmosphere">5.2 Energy balance models of the atmosphere</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">Energy balance models of the atmosphere</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solar-constant-s-0">Solar Constant <span class="math notranslate nohighlight">\(S_0\)</span></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#planetary-albedo">Planetary Albedo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#effective-emitting-temperature-of-the-earth">Effective Emitting Temperature of the Earth</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article" role="main">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="chapter-5-radiation">
+<h1>Chapter 5 — Radiation<a class="headerlink" href="#chapter-5-radiation" title="Permalink to this heading">#</a></h1>
+<section id="radiative-processes">
+<h2>Radiative processes<a class="headerlink" href="#radiative-processes" title="Permalink to this heading">#</a></h2>
+<ul class="simple">
+<li><p>The sun (Fig. 5.1) is the fundamental energy source of the planet, and the uneven absorption of solar radiation leads to the large-scale weather patterns that redistribute heat.</p></li>
+<li><p>Perturbations to radiative processes are responsible for climate variability through the greenhouse effect, volcanic eruptions and solar variability.</p></li>
+<li><p>Understanding radiative processes is also important for remote sensing of the atmosphere.</p></li>
+</ul>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_sun.png" style="width:40%; max-width:400px;" alt="Figure 5.1: The sun.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.1: The sun! (source: z.about.com)</figcaption>
+</figure>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="c1"># Standard imports — run this cell first</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
+<span class="kn">from</span> <span class="nn">ipywidgets</span> <span class="kn">import</span> <span class="n">interact</span><span class="p">,</span> <span class="n">FloatSlider</span>
+<span class="kn">from</span> <span class="nn">scipy.optimize</span> <span class="kn">import</span> <span class="n">brentq</span>
+
+<span class="c1"># Physical constants (used throughout)</span>
+<span class="n">h</span>  <span class="o">=</span> <span class="mf">6.626e-34</span>   <span class="c1"># Planck constant  [J s]</span>
+<span class="n">c</span>  <span class="o">=</span> <span class="mf">3.0e8</span>       <span class="c1"># Speed of light   [m s⁻¹]</span>
+<span class="n">kB</span> <span class="o">=</span> <span class="mf">1.381e-23</span>   <span class="c1"># Boltzmann const  [J K⁻¹]</span>
+<span class="n">sigma</span> <span class="o">=</span> <span class="mf">5.67e-8</span>  <span class="c1"># Stefan–Boltzmann [W m⁻² K⁻⁴]</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Imports OK&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  h  = </span><span class="si">{</span><span class="n">h</span><span class="si">}</span><span class="s1">  J s&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  c  = </span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s1">  m s⁻¹&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  kB = </span><span class="si">{</span><span class="n">kB</span><span class="si">}</span><span class="s1">  J K⁻¹&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  σ  = </span><span class="si">{</span><span class="n">sigma</span><span class="si">}</span><span class="s1">  W m⁻² K⁻⁴&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Imports OK
+  h  = 6.626e-34  J s
+  c  = 300000000.0  m s⁻¹
+  kB = 1.381e-23  J K⁻¹
+  σ  = 5.67e-08  W m⁻² K⁻⁴
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<hr class="docutils" />
+<section id="definitions-of-the-radiative-field">
+<h2>5.1 Definitions of the radiative field<a class="headerlink" href="#definitions-of-the-radiative-field" title="Permalink to this heading">#</a></h2>
+<section id="electromagnetic-radiation">
+<h3>Electromagnetic radiation<a class="headerlink" href="#electromagnetic-radiation" title="Permalink to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Electromagnetic radiation (EMR) can be considered as an ensemble of waves propagating at the speed of light, but also as photon particles travelling through space.</p></li>
+<li><p>The EMR wave has both electric and magnetic field components and carry energy. EMR is created from other types of energy, and converted to other types of energy when destroyed, usually when interacting with matter.</p></li>
+<li><p>For example, the vibrational and rotational kinetic energy of molecules can be converted into EMR by the emission of a photon, or can increase by the absorption of a photon.</p></li>
+</ul>
+<p>As with other waves, we describe EMR in terms of its frequency and wavelength.</p>
+</section>
+<section id="electromagnetic-spectrum">
+<h3>Electromagnetic spectrum<a class="headerlink" href="#electromagnetic-spectrum" title="Permalink to this heading">#</a></h3>
+<p>The electromagnetic (EM) spectrum is the range of all possible electromagnetic radiation frequencies. The “electromagnetic spectrum” of an object is the characteristic distribution of electromagnetic radiation from that particular object.</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_electromagnetic_spectrum.png" style="width:85%; max-width:750px;" alt="Figure 5.2: Electromagnetic spectrum with visible bands highlighted.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.2: Electromagnetic spectrum with visible bands highlighted.</figcaption>
+</figure>
+<p>Bands that are important for atmospheric radiative processes are the ultraviolet, visible (400 to 700 nm), near/thermal infra-red (Fig. 5.2).</p>
+</section>
+<section id="electro-magnetic-wave">
+<h3>Electro-magnetic wave<a class="headerlink" href="#electro-magnetic-wave" title="Permalink to this heading">#</a></h3>
+<p>Electro-magnetic waves have a speed of <span class="math notranslate nohighlight">\(c = 3 \times 10^8\)</span> m/s (Fig. 5.3), with speed, frequency <span class="math notranslate nohighlight">\(\nu\)</span> and wavelength <span class="math notranslate nohighlight">\(\lambda\)</span> related by</p>
+<div class="math notranslate nohighlight">
+\[c = \nu\lambda \tag{5.1}\]</div>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_wave_form.png" style="width:70%; max-width:700px;" alt="Figure 5.3: Propagating electromagnetic wave.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.3: Propagating electromagnetic wave.</figcaption>
+</figure>
+<p>The Earth with radius <span class="math notranslate nohighlight">\(r_e\)</span> orbits the sun (radius <span class="math notranslate nohighlight">\(r_s\)</span>) at a distance of <span class="math notranslate nohighlight">\(r_d\)</span> and intercepts a tiny fraction of the sun’s emitted energy (see sketch in Fig. 5.4). This will be balanced by the emission of radiation from the Earth-atmosphere system. We will use this balance to derive the mean temperature of Earth.</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_sun_earth_geometry_simple.png" style="width:70%; max-width:700px;" alt="Figure 5.4: Schematic of the Sun–Earth system.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.4: Schematic of the Sun–Earth system.</figcaption>
+</figure>
+</section>
+<section id="irradiance-f-and-radiant-emittance-e">
+<h3>Irradiance <span class="math notranslate nohighlight">\(F\)</span> and Radiant Emittance <span class="math notranslate nohighlight">\(E\)</span><a class="headerlink" href="#irradiance-f-and-radiant-emittance-e" title="Permalink to this heading">#</a></h3>
+<p>Irradiance and radiant emittance are radiometry terms for the power of electromagnetic radiation arriving or leaving a flat-plate surface, per unit area, integrated over the hemisphere above the plate (Fig. 5.5). Irradiance is used when the electromagnetic radiation is <em>incident</em> on the surface while radiant emittance is used when the radiation is <em>emerging</em> from the surface.</p>
+<p>The total energy per unit time is called the radiant flux and has units of J s<span class="math notranslate nohighlight">\(^{-1}\)</span> or W. As the irradiance and radiant emittance are measured per unit area they have units W m<span class="math notranslate nohighlight">\(^{-2}\)</span>. Note that there is nothing in the definition of irradiance that tells us from which direction the radiation arrives or is emitted (Fig. 5.6), so we therefore introduce the solid angle.</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_irradiance1.png" style="width:70%; max-width:700px;" alt="Figure 5.5: Sketch of radiation incident on a flat plate.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.5: Sketch of radiation incident on a flat plate.</figcaption>
+</figure>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_irradiance2.png" style="width:70%; max-width:700px;" alt="Figure 5.6: The irradiance can be equivalent with radiation arriving from two different directions.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.6: The irradiance can be equivalent with radiation arriving from two different directions.</figcaption>
+</figure>
+</section>
+<section id="solid-angle">
+<h3>5.1.1 Solid angle<a class="headerlink" href="#solid-angle" title="Permalink to this heading">#</a></h3>
+<p><strong>Solid Angle <span class="math notranslate nohighlight">\(\Omega\)</span></strong></p>
+<p>The solid angle, <span class="math notranslate nohighlight">\(\Omega\)</span>, is the angle in three-dimensional space that an object subtends at a point. It is a measure of how big that object appears to an observer looking from that point. The solid angle is proportional to the surface area, <span class="math notranslate nohighlight">\(A\)</span>, of a projection of that object onto a sphere centred at that point, and inversely proportional to the square of the sphere’s radius, <span class="math notranslate nohighlight">\(r\)</span> (Fig. 5.7).</p>
+<p>We define the solid angle</p>
+<div class="math notranslate nohighlight">
+\[\Omega = \frac{A}{r^2} \tag{5.2}\]</div>
+<p>and it has units of steradians or sr.</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_solid_angle_defn.png" style="width:70%; max-width:700px;" alt="Figure 5.7: Definition of the solid angle.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.7: Definition of the solid angle.</figcaption>
+</figure>
+<p>An important special case for radiation is the integration over a hemisphere of unit radius in spherical coordinates (Fig. 5.8). The angle to the zenith is defined by <span class="math notranslate nohighlight">\(\theta\)</span>, with <span class="math notranslate nohighlight">\(\theta = 0\)</span> marking the vertical axis normal to the surface and the azimuth angle is defined by <span class="math notranslate nohighlight">\(\phi\)</span>.</p>
+<p>We integrate elements of solid angle <span class="math notranslate nohighlight">\(d\Omega\)</span> over concentric circles starting in the horizontal direction. The azimuth dimension of the solid angle element <span class="math notranslate nohighlight">\(d\Omega\)</span> is <span class="math notranslate nohighlight">\(\sin\theta\,d\phi\)</span>. The vertical dimension of <span class="math notranslate nohighlight">\(d\Omega\)</span> is <span class="math notranslate nohighlight">\(d\theta\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[\int_{\text{hemisphere}} d\Omega = \int_0^{2\pi}\int_0^{\pi/2} \sin\theta\,d\theta\,d\phi = 2\pi \quad \text{sr} \tag{5.3}\]</div>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_solid_hemi2.png" style="width:70%; max-width:700px;" alt="Figure 5.8: Integration of solid angle over a hemisphere.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.8: Integration of solid angle over a hemisphere.</figcaption>
+</figure>
+</section>
+<section id="radiance">
+<h3>Radiance<a class="headerlink" href="#radiance" title="Permalink to this heading">#</a></h3>
+<p>The radiance is the flux density per unit solid angle coming from a direction <span class="math notranslate nohighlight">\(( \theta, \phi )\)</span>. We write this <span class="math notranslate nohighlight">\(L(\theta, \phi)\)</span> with units W m<span class="math notranslate nohighlight">\(^{-2}\)</span> sr<span class="math notranslate nohighlight">\(^{-1}\)</span>.</p>
+<p>Consider a surface area of <span class="math notranslate nohighlight">\(\Delta A_\text{norm}\)</span> normal to the direction <span class="math notranslate nohighlight">\((\theta, \phi)\)</span>, the radiant flux received from the solid angle <span class="math notranslate nohighlight">\(\Delta\Omega\)</span> will be <span class="math notranslate nohighlight">\(L(\theta, \phi)\,\Delta\Omega\,\Delta A_\text{norm}\)</span> (Fig. 5.9).</p>
+<p>However, in general the receiving surface will not be normal to <span class="math notranslate nohighlight">\((\theta, \phi)\)</span>. If we take the special case where the receiving surface of dimension <span class="math notranslate nohighlight">\(\Delta A\)</span> is horizontal, then the projection of this area onto the surface normal to direction <span class="math notranslate nohighlight">\((\theta, \phi)\)</span> is given by <span class="math notranslate nohighlight">\(\Delta A_\text{norm} = \Delta A \cos\theta\)</span> (Fig. 5.10).</p>
+<p>Thus in general the contribution to the radiant flux incident on a horizontal surface is given by <span class="math notranslate nohighlight">\(L(\theta, \phi)\,\Delta\Omega\,\Delta A\cos\theta\)</span>. For unit area, then the radiant flux has units W m<span class="math notranslate nohighlight">\(^{-2}\)</span>.</p>
+<p>With remote sensing we need a device capable of measuring radiation from different directions with very small solid angles to achieve the best resolution possible (Fig. 5.11).</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_radiance1.png" style="width:70%; max-width:700px;" alt="Figure 5.9: Definition of radiance — sketch 1.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.9: Definition of radiance — sketch 1.</figcaption>
+</figure>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_radiance2.png" style="width:70%; max-width:700px;" alt="Figure 5.10: Definition of radiance — sketch 2.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.10: Definition of radiance — sketch 2.</figcaption>
+</figure>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_satellite.png" style="width:70%; max-width:700px;" alt="Figure 5.11: Schematic of why small solid angles are required for remote sensing (source: NASA).">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.11: Schematic of why small solid angles are required for remote sensing (source: NASA).</figcaption>
+</figure>
+</section>
+<section id="irradiance-f-definition">
+<h3>Irradiance <span class="math notranslate nohighlight">\(F\)</span> — Definition<a class="headerlink" href="#irradiance-f-definition" title="Permalink to this heading">#</a></h3>
+<p>We return to the concept of irradiance, which is the total radiance integrated over all solid angles over a hemisphere. Thus</p>
+<div class="math notranslate nohighlight">
+\[F = \int_{\text{hemisphere}} L(\theta,\phi)\cos\theta\,d\Omega = \int_0^{2\pi}\int_0^{\pi/2} L(\theta,\phi)\cos\theta\sin\theta\,d\theta\,d\phi \tag{5.4}\]</div>
+</section>
+<section id="isotropic-radiation">
+<h3>Isotropic radiation<a class="headerlink" href="#isotropic-radiation" title="Permalink to this heading">#</a></h3>
+<p>An important special case is isotropic radiation, namely that the radiative flux has the same intensity regardless of the direction, and thus <span class="math notranslate nohighlight">\(L\)</span> is independent of direction. Examples include:</p>
+<ul class="simple">
+<li><p>Emission from a black body.</p></li>
+<li><p>Solar radiation beneath a cloud of moderate thickness due to multiple scattering of photons.</p></li>
+<li><p>Background microwave radiation from the big bang.</p></li>
+</ul>
+<p>In this case we may write</p>
+<div class="math notranslate nohighlight">
+\[F = L\int_0^{2\pi}\int_0^{\pi/2}\cos\theta\sin\theta\,d\theta\,d\phi \tag{5.5}\]</div>
+<p>which can be solved using the substitution <span class="math notranslate nohighlight">\(y = \sin\theta\)</span>, <span class="math notranslate nohighlight">\(dy = \cos\theta\,d\theta\)</span> to give</p>
+<div class="math notranslate nohighlight">
+\[\boxed{F = \pi L} \tag{5.6}\]</div>
+<blockquote>
+<div><p><strong>Q:</strong> What are the units of <span class="math notranslate nohighlight">\(\pi\)</span> in (5.5)? The units of <span class="math notranslate nohighlight">\(\pi\)</span> are steradians.</p>
+</div></blockquote>
+<p>From now on we write <span class="math notranslate nohighlight">\(L\)</span> for brevity, but recall always that radiance is generally anisotropic.</p>
+<p>In our derivation of the Earth’s energy balance, we are going to assume that the Sun and Earth can be treated approximately as black bodies.</p>
+</section>
+<section id="black-body">
+<h3>Black Body<a class="headerlink" href="#black-body" title="Permalink to this heading">#</a></h3>
+<p>A black body is an object that completely absorbs all incident electromagnetic radiation. No electromagnetic radiation passes through it and none is reflected. It is also a perfect emitter of radiation.</p>
+<p>By the end of the 1800s lab experimentation with close approximations to black bodies (Fig. 5.12) had led to experimental establishment of their emission as a function of wavelength and temperature.</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_idealized_black_body.png" style="width:70%; max-width:700px;" alt="Figure 5.12: Idealised black body — chamber of graphite walls held at constant temperature. A small hole allows measurement of the emitted radiation without contamination.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.12: Idealised black body — chamber of graphite walls held at constant temperature. A small hole allows measurement of the emitted radiation without contamination.</figcaption>
+</figure>
+<p>Classical theory was unable to reproduce these curves; classical theory predicted emission to tend to infinity at increasingly shorter wavelengths. By assuming the energy <span class="math notranslate nohighlight">\(E\)</span> was quantised and related to frequency <span class="math notranslate nohighlight">\(\nu\)</span> as</p>
+<div class="math notranslate nohighlight">
+\[E = h\nu \tag{5.7}\]</div>
+<p>(the constant <span class="math notranslate nohighlight">\(h = 6.63 \times 10^{-34}\)</span> J s is the Planck constant), Planck was able to solve the Ultraviolet catastrophe and derive a theory for emission that matched observations across all wavelengths.</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_UV_cata.png" style="width:70%; max-width:700px;" alt="Figure 5.13: The UV catastrophe — classical theory fails spectacularly at short wavelengths to predict black body emission.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.13: The UV catastrophe — classical theory fails spectacularly at short wavelengths to predict black body emission.</figcaption>
+</figure></section>
+<section id="planck-function">
+<h3>Planck Function<a class="headerlink" href="#planck-function" title="Permalink to this heading">#</a></h3>
+<p>The Planck Function giving the radiance for wavelength <span class="math notranslate nohighlight">\(\lambda\)</span> as a function of <span class="math notranslate nohighlight">\(T\)</span> is:</p>
+<div class="math notranslate nohighlight">
+\[L_\lambda(T) = \frac{2hc^2}{\lambda^5\left(e^{\frac{hc}{k\lambda T}}-1\right)} \tag{5.8}\]</div>
+<p>where <span class="math notranslate nohighlight">\(k = 1.38 \times 10^{-23}\)</span> J K<span class="math notranslate nohighlight">\(^{-1}\)</span> is the Boltzmann constant. The emitted power per unit area of emitting surface, per unit solid angle, and per unit wavelength.</p>
+<p>We can derive the frequency form of the Planck function. The change in the Planck function for a finite change in wavelength <span class="math notranslate nohighlight">\(d\lambda\)</span> is equal to the change for an equivalent change in frequency <span class="math notranslate nohighlight">\(d\nu\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[L_\lambda(T)\,d\lambda = -L_\nu(T)\,d\nu \tag{5.9}\]</div>
+<p>with the minus sign indicating that an increase in wavelength corresponds to a decrease in frequency. Using the chain rule on eqn. 5.1 we find that <span class="math notranslate nohighlight">\(\frac{d\lambda}{d\nu} = \frac{-c}{\nu^2}\)</span>, substituted into eqn. 5.8 and using again eqn. 5.1 gives:</p>
+<div class="math notranslate nohighlight">
+\[L_\nu(T) = \frac{2h\nu^3}{c^2\left(e^{\frac{h\nu}{kT}}-1\right)} \tag{5.10}\]</div>
+</section>
+<section id="id1">
+<h3>Planck Function<a class="headerlink" href="#id1" title="Permalink to this heading">#</a></h3>
+<p>The Planck Function giving the radiance for wavelength <span class="math notranslate nohighlight">\(\lambda\)</span> as a function of <span class="math notranslate nohighlight">\(T\)</span> is:</p>
+<div class="math notranslate nohighlight">
+\[L_\lambda(T) = \frac{2hc^2}{\lambda^5\left(e^{\frac{hc}{k\lambda T}}-1\right)} \tag{5.8}\]</div>
+<p>where <span class="math notranslate nohighlight">\(k = 1.38 \times 10^{-23}\)</span> J K<span class="math notranslate nohighlight">\(^{-1}\)</span> is the Boltzmann constant. The emitted power per unit area of emitting surface, per unit solid angle, and per unit wavelength.</p>
+<p>We can derive the frequency form of the Planck function. The change in the Planck function for a finite change in wavelength <span class="math notranslate nohighlight">\(d\lambda\)</span> is equal to the change for an equivalent change in frequency <span class="math notranslate nohighlight">\(d\nu\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[L_\lambda(T)\,d\lambda = -L_\nu(T)\,d\nu \tag{5.9}\]</div>
+<p>with the minus sign indicating that an increase in wavelength corresponds to a decrease in frequency. Using the chain rule on eqn. 5.1 we find that <span class="math notranslate nohighlight">\(\frac{d\lambda}{d\nu} = \frac{-c}{\nu^2}\)</span>, substituted into eqn. 5.8 and using again eqn. 5.1 gives:</p>
+<div class="math notranslate nohighlight">
+\[L_\nu(T) = \frac{2h\nu^3}{c^2\left(e^{\frac{h\nu}{kT}}-1\right)} \tag{5.10}\]</div>
+<p>Examples of the Planck function for temperatures between 200 to 300 K are given in Fig. 5.14. Note how the peak in Fig. 5.14 moves to shorter wavelengths as the temperature increases.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="c1"># Figure 5.14 — Black body emission at three tropospheric temperatures</span>
+<span class="c1"># Interactive: slider moves a live Planck curve against the fixed reference curves</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
+<span class="kn">from</span> <span class="nn">ipywidgets</span> <span class="kn">import</span> <span class="n">interact</span><span class="p">,</span> <span class="n">FloatSlider</span>
+
+<span class="c1"># Physical constants</span>
+<span class="n">h</span>  <span class="o">=</span> <span class="mf">6.626e-34</span>   <span class="c1"># Planck constant  [J s]</span>
+<span class="n">c</span>  <span class="o">=</span> <span class="mf">3.0e8</span>       <span class="c1"># Speed of light   [m s⁻¹]</span>
+<span class="n">kB</span> <span class="o">=</span> <span class="mf">1.381e-23</span>   <span class="c1"># Boltzmann const  [J K⁻¹]</span>
+
+<span class="k">def</span> <span class="nf">planck_lam</span><span class="p">(</span><span class="n">lam_um</span><span class="p">,</span> <span class="n">T</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Spectral radiance  L_lambda  [W m⁻² sr⁻¹ µm⁻¹].</span>
+<span class="sd">    lam_um : wavelength in µm;  T : temperature in K.&quot;&quot;&quot;</span>
+    <span class="n">lam_m</span> <span class="o">=</span> <span class="n">lam_um</span> <span class="o">*</span> <span class="mf">1e-6</span>
+    <span class="k">return</span> <span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">h</span><span class="o">*</span><span class="n">c</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">lam_m</span><span class="o">**</span><span class="mi">5</span> <span class="o">*</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">h</span><span class="o">*</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">kB</span> <span class="o">*</span> <span class="n">lam_m</span> <span class="o">*</span> <span class="n">T</span><span class="p">))</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span> <span class="o">*</span> <span class="mf">1e-6</span>
+
+<span class="n">lam</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">3000</span><span class="p">)</span>   <span class="c1"># µm — thermal IR range matching Fig. 5.14</span>
+
+<span class="c1"># Reference curves (the three fixed background lines of Fig. 5.14)</span>
+<span class="n">ref_curves</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s1">&#39;200 K&#39;</span><span class="p">:</span> <span class="p">(</span><span class="s1">&#39;dotted&#39;</span><span class="p">,</span> <span class="s1">&#39;#1f77b4&#39;</span><span class="p">),</span>
+    <span class="s1">&#39;250 K&#39;</span><span class="p">:</span> <span class="p">(</span><span class="s1">&#39;dashed&#39;</span><span class="p">,</span> <span class="s1">&#39;#ff7f0e&#39;</span><span class="p">),</span>
+    <span class="s1">&#39;300 K&#39;</span><span class="p">:</span> <span class="p">(</span><span class="s1">&#39;solid&#39;</span><span class="p">,</span>  <span class="s1">&#39;#2ca02c&#39;</span><span class="p">),</span>
+<span class="p">}</span>
+
+<span class="k">def</span> <span class="nf">plot_fig514</span><span class="p">(</span><span class="n">T</span><span class="o">=</span><span class="mi">255</span><span class="p">):</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+
+    <span class="c1"># Fixed reference curves — always shown in background</span>
+    <span class="k">for</span> <span class="n">lbl</span><span class="p">,</span> <span class="p">(</span><span class="n">ls</span><span class="p">,</span> <span class="n">col</span><span class="p">)</span> <span class="ow">in</span> <span class="n">ref_curves</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+        <span class="n">T_val</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">lbl</span><span class="o">.</span><span class="n">split</span><span class="p">()[</span><span class="mi">0</span><span class="p">])</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="n">planck_lam</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="n">T_val</span><span class="p">),</span>
+                <span class="n">linestyle</span><span class="o">=</span><span class="n">ls</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">col</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.6</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">lbl</span><span class="p">)</span>
+
+    <span class="c1"># Interactive slider curve</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="n">planck_lam</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="n">T</span><span class="p">),</span>
+            <span class="n">color</span><span class="o">=</span><span class="s1">&#39;crimson&#39;</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">T</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1"> K  (slider)&#39;</span><span class="p">)</span>
+
+    <span class="c1"># Mark Wien peak of slider curve</span>
+    <span class="n">lam_peak</span> <span class="o">=</span> <span class="mf">2897.0</span> <span class="o">/</span> <span class="n">T</span>
+    <span class="n">B_peak</span>   <span class="o">=</span> <span class="n">planck_lam</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">lam_peak</span><span class="p">]),</span> <span class="n">T</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="n">lam_peak</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;crimson&#39;</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span> <span class="n">ls</span><span class="o">=</span><span class="s1">&#39;--&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;λ_max = </span><span class="si">{</span><span class="n">lam_peak</span><span class="si">:</span><span class="s1">.1f</span><span class="si">}</span><span class="s1"> µm&#39;</span><span class="p">,</span>
+                <span class="n">xy</span><span class="o">=</span><span class="p">(</span><span class="n">lam_peak</span><span class="p">,</span> <span class="n">B_peak</span><span class="p">),</span> <span class="n">xytext</span><span class="o">=</span><span class="p">(</span><span class="n">lam_peak</span> <span class="o">+</span> <span class="mi">4</span><span class="p">,</span> <span class="n">B_peak</span> <span class="o">*</span> <span class="mf">0.80</span><span class="p">),</span>
+                <span class="n">fontsize</span><span class="o">=</span><span class="mi">9</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;crimson&#39;</span><span class="p">,</span>
+                <span class="n">arrowprops</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">arrowstyle</span><span class="o">=</span><span class="s1">&#39;-&gt;&#39;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;crimson&#39;</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.9</span><span class="p">))</span>
+
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">&#39;wavelength (microns)&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;$L_\lambda$  (W m$^{-2}$ sr$^{-1}$ µm$^{-1}$)&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Fig. 5.14 — Black body emission at tropospheric temperatures</span><span class="se">\n</span><span class="s1">&#39;</span>
+                 <span class="sa">f</span><span class="s1">&#39;Slider: T = </span><span class="si">{</span><span class="n">T</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1"> K&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">60</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="n">bottom</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.3</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="n">slider_514</span> <span class="o">=</span> <span class="n">FloatSlider</span><span class="p">(</span><span class="n">value</span><span class="o">=</span><span class="mi">255</span><span class="p">,</span> <span class="nb">min</span><span class="o">=</span><span class="mi">150</span><span class="p">,</span> <span class="nb">max</span><span class="o">=</span><span class="mi">400</span><span class="p">,</span> <span class="n">step</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+                         <span class="n">description</span><span class="o">=</span><span class="s1">&#39;T (K)&#39;</span><span class="p">,</span> <span class="n">continuous_update</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                         <span class="n">style</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;description_width&#39;</span><span class="p">:</span> <span class="s1">&#39;60px&#39;</span><span class="p">})</span>
+<span class="n">interact</span><span class="p">(</span><span class="n">plot_fig514</span><span class="p">,</span> <span class="n">T</span><span class="o">=</span><span class="n">slider_514</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<script type="application/vnd.jupyter.widget-view+json">{"model_id": "c981d80f320b49f7b00e504e73a88858", "version_major": 2, "version_minor": 0}</script></div>
+</div>
+<p>At room temperature, black bodies emit mostly infrared light (<span class="math notranslate nohighlight">\(\lambda &gt; 4\,\mu\)</span>m), but as the temperature increases past a few hundred degrees Celsius, black bodies start to emit visible wavelengths, from red, through orange, yellow, and white before ending up at blue, beyond which the emission includes increasing amounts of ultraviolet (e.g. Fig. 5.15).</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_coals.jpg" style="width:70%; max-width:700px;" alt="Figure 5.15: The colours indicate the temperature of the emitting body.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.15: The colours indicate the temperature of the emitting body.</figcaption>
+</figure>
+<p>While there is no such thing as a “perfect” black body, we can assume it to be a good first order approximation for many objects/gases that are in thermal equilibrium. For gases this means that collisions between molecules are much more frequent than photon emission and energy state changes.</p>
+<p>The Sun and Earth, to reasonably good approximation can be treated as black bodies (e.g. sun emission curve in Fig. 5.16).</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_solar_bb_curve.png" style="width:70%; max-width:700px;" alt="Figure 5.16: The sun's emission compared to an idealised black body curve at 5800 K.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.16: The sun's emission compared to an idealised black body curve at 5800 K.</figcaption>
+</figure>
+<p>The position of the peak as a function of wavelength can be found by solving <span class="math notranslate nohighlight">\(dL_\lambda/d\lambda = 0\)</span>.</p>
+<p>From eqn. 5.8 we see</p>
+<div class="math notranslate nohighlight">
+\[\frac{dL_\lambda}{d\lambda} = \frac{-2hc^2\lambda^5 e^{\frac{hc}{k\lambda T}} \frac{-hc}{kT\lambda^2} + \left(e^{\frac{hc}{k\lambda T}}-1\right)5\lambda^4}{\lambda^{10} \left(e^{\frac{hc}{k\lambda T}}-1\right)^2} \tag{5.11}\]</div>
+<p>and then with some cancellations of <span class="math notranslate nohighlight">\(\lambda\)</span>, we see <span class="math notranslate nohighlight">\(dL/d\lambda = 0\)</span> thus implies that:</p>
+<div class="math notranslate nohighlight">
+\[-e^{\frac{hc}{k\lambda T}}\frac{hc}{k\lambda T} + \left(e^{\frac{hc}{k\lambda T}}-1\right)5 = 0 \tag{5.12}\]</div>
+<p>We now substitute <span class="math notranslate nohighlight">\(x = \frac{hc}{k\lambda T}\)</span> to get:</p>
+<div class="math notranslate nohighlight">
+\[5(e^x - 1) - xe^x = 0 \tag{5.13}\]</div>
+<p>This has to be solved numerically, which results in the solution <span class="math notranslate nohighlight">\(x = 4.965\)</span>, and thus <span class="math notranslate nohighlight">\(\lambda_\text{max} = \frac{hc}{kxT}\)</span>. Inserting the values of <span class="math notranslate nohighlight">\(h\)</span>, <span class="math notranslate nohighlight">\(c\)</span>, <span class="math notranslate nohighlight">\(k\)</span> and <span class="math notranslate nohighlight">\(x\)</span> we get</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="c1"># Numerical solution of  5(e^x - 1) - x e^x = 0  → Wien&#39;s law</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="kn">from</span> <span class="nn">scipy.optimize</span> <span class="kn">import</span> <span class="n">brentq</span>
+
+<span class="k">def</span> <span class="nf">wien_eq</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">5</span><span class="o">*</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">-</span> <span class="n">x</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+
+<span class="n">x_sol</span> <span class="o">=</span> <span class="n">brentq</span><span class="p">(</span><span class="n">wien_eq</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
+<span class="n">wien_const</span> <span class="o">=</span> <span class="p">(</span><span class="n">h</span> <span class="o">*</span> <span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">kB</span> <span class="o">*</span> <span class="n">x_sol</span><span class="p">))</span> <span class="o">*</span> <span class="mf">1e6</span>   <span class="c1"># µm K</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Numerical solution:  x = </span><span class="si">{</span><span class="n">x_sol</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Wien&#39;s constant  b = hc/(k·x) = </span><span class="si">{</span><span class="n">wien_const</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">  µm K&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;  Wien</span><span class="se">\&#39;</span><span class="s1">s Displacement Law:&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;  λ_max = 2897 µm K / T&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  λ_max (Sun,   T=5800 K) = </span><span class="si">{</span><span class="mi">2897</span><span class="o">/</span><span class="mi">5800</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> µm = </span><span class="si">{</span><span class="mi">2897</span><span class="o">/</span><span class="mi">5800</span><span class="o">*</span><span class="mi">1000</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> nm&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  λ_max (Earth, T=255  K) = </span><span class="si">{</span><span class="mi">2897</span><span class="o">/</span><span class="mi">255</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">  µm&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Numerical solution:  x = 4.9651
+Wien&#39;s constant  b = hc/(k·x) = 2899.0  µm K
+
+  Wien&#39;s Displacement Law:
+  λ_max = 2897 µm K / T
+
+  λ_max (Sun,   T=5800 K) = 0.4995 µm = 499.5 nm
+  λ_max (Earth, T=255  K) = 11.36  µm
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="wien-s-displacement-law">
+<h3>Wien’s Displacement Law<a class="headerlink" href="#wien-s-displacement-law" title="Permalink to this heading">#</a></h3>
+<p>The relationship describing the wavelength at which emission is at a maximum is</p>
+<div class="math notranslate nohighlight">
+\[\boxed{\lambda_\text{max} = \frac{2897\,\mu\text{m K}}{T}} \tag{5.14}\]</div>
+<p>Integrating eqn. (5.8) across all wavelengths gives the total emitted energy per unit area per unit solid angle, in other words the radiance <span class="math notranslate nohighlight">\(L\)</span>. Thus</p>
+<div class="math notranslate nohighlight">
+\[L \equiv \int_0^\infty L_\lambda\,d\lambda = \int_0^\infty \frac{2hc^2}{\lambda^5\left(e^{\frac{hc}{k\lambda T}}-1\right)}\,d\lambda \tag{5.15}\]</div>
+<p>We again make the substitution <span class="math notranslate nohighlight">\(x = \frac{hc}{k\lambda T}\)</span>, implying <span class="math notranslate nohighlight">\(dx = \frac{-hc}{k\lambda^2 T}d\lambda\)</span>, to get</p>
+<div class="math notranslate nohighlight">
+\[L = \frac{-2hc^2 kT}{hc}\left(\frac{kT}{hc}\right)^3 \int_\infty^0 \frac{x^3}{e^x - 1}\,dx \tag{5.16}\]</div>
+<p>which simplifies to (dropping minus as we reverse the integration limits)</p>
+<div class="math notranslate nohighlight">
+\[L = \frac{2(kT)^4}{h^3 c^2}\int_0^\infty \frac{x^3}{e^x - 1}\,dx \tag{5.17}\]</div>
+<p>Using the solution <span class="math notranslate nohighlight">\(\displaystyle\int_0^\infty \frac{x^3}{e^x-1}\,dx = \frac{\pi^4}{15}\)</span> we get</p>
+<div class="math notranslate nohighlight">
+\[L = \frac{2\pi^4(kT)^4}{15h^3c^2} \tag{5.18}\]</div>
+<p>We now want to integrate <span class="math notranslate nohighlight">\(L\)</span> over the hemisphere to give us the total radiant emittance <span class="math notranslate nohighlight">\(F\)</span> from a unit area flat plate over all wavelengths. We calculated this in the derivation of eqn. 5.5 which tells us in the case of isotropic blackbody radiation <span class="math notranslate nohighlight">\(F = \pi L\)</span>. Thus we derive the</p>
+</section>
+<section id="stefanboltzmann-law">
+<h3>Stefan–Boltzmann Law<a class="headerlink" href="#stefanboltzmann-law" title="Permalink to this heading">#</a></h3>
+<div class="math notranslate nohighlight">
+\[\boxed{F = \frac{2\pi^5 k^4}{15h^3c^2}\,T^4 = \sigma T^4} \tag{5.19}\]</div>
+<p>where <span class="math notranslate nohighlight">\(\sigma\)</span> is the Stefan–Boltzmann constant:</p>
+<div class="math notranslate nohighlight">
+\[\sigma = \frac{2\pi^5 k^4}{15h^3c^2} = 5.67 \times 10^{-8}\,\text{W m}^{-2}\,\text{K}^{-4} \tag{5.20}\]</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="c1"># Verify the Stefan–Boltzmann constant from first principles</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+
+<span class="n">h</span>    <span class="o">=</span> <span class="mf">6.626e-34</span>
+<span class="n">c</span>    <span class="o">=</span> <span class="mf">3.0e8</span>
+<span class="n">kB</span>   <span class="o">=</span> <span class="mf">1.381e-23</span>
+
+<span class="n">sigma_derived</span> <span class="o">=</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">**</span><span class="mi">5</span> <span class="o">*</span> <span class="n">kB</span><span class="o">**</span><span class="mi">4</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">15</span> <span class="o">*</span> <span class="n">h</span><span class="o">**</span><span class="mi">3</span> <span class="o">*</span> <span class="n">c</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">sigma_known</span>   <span class="o">=</span> <span class="mf">5.67e-8</span>   <span class="c1"># W m⁻² K⁻⁴</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Stefan–Boltzmann constant from first principles:&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  σ = 2π⁵k⁴ / (15h³c²) = </span><span class="si">{</span><span class="n">sigma_derived</span><span class="si">:</span><span class="s1">.4e</span><span class="si">}</span><span class="s1">  W m⁻² K⁻⁴&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  σ (tabulated)         = </span><span class="si">{</span><span class="n">sigma_known</span><span class="si">:</span><span class="s1">.4e</span><span class="si">}</span><span class="s1">  W m⁻² K⁻⁴&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Total radiance L = σT⁴/π  (per sr):&#39;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">T</span><span class="p">,</span> <span class="n">label</span> <span class="ow">in</span> <span class="p">[(</span><span class="mi">200</span><span class="p">,</span><span class="s1">&#39;200 K&#39;</span><span class="p">),</span> <span class="p">(</span><span class="mi">250</span><span class="p">,</span><span class="s1">&#39;250 K&#39;</span><span class="p">),</span> <span class="p">(</span><span class="mi">300</span><span class="p">,</span><span class="s1">&#39;300 K&#39;</span><span class="p">),</span>
+                  <span class="p">(</span><span class="mi">255</span><span class="p">,</span><span class="s1">&#39;Earth eff. 255 K&#39;</span><span class="p">),</span> <span class="p">(</span><span class="mi">5800</span><span class="p">,</span><span class="s1">&#39;Sun 5800 K&#39;</span><span class="p">)]:</span>
+    <span class="n">F</span> <span class="o">=</span> <span class="n">sigma_derived</span> <span class="o">*</span> <span class="n">T</span><span class="o">**</span><span class="mi">4</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  T = </span><span class="si">{</span><span class="n">T</span><span class="si">:</span><span class="s1">5d</span><span class="si">}</span><span class="s1"> K  (</span><span class="si">{</span><span class="n">label</span><span class="si">:</span><span class="s1">&lt;18s</span><span class="si">}</span><span class="s1">)  F = </span><span class="si">{</span><span class="n">F</span><span class="si">:</span><span class="s1">.4e</span><span class="si">}</span><span class="s1">  W m⁻²&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Stefan–Boltzmann constant from first principles:
+  σ = 2π⁵k⁴ / (15h³c²) = 5.6685e-08  W m⁻² K⁻⁴
+  σ (tabulated)         = 5.6700e-08  W m⁻² K⁻⁴
+
+Total radiance L = σT⁴/π  (per sr):
+  T =   200 K  (200 K             )  F = 9.0696e+01  W m⁻²
+  T =   250 K  (250 K             )  F = 2.2142e+02  W m⁻²
+  T =   300 K  (300 K             )  F = 4.5915e+02  W m⁻²
+  T =   255 K  (Earth eff. 255 K  )  F = 2.3968e+02  W m⁻²
+  T =  5800 K  (Sun 5800 K        )  F = 6.4147e+07  W m⁻²
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<hr class="docutils" />
+<section id="kirchhoff-s-law">
+<h3>5.1.2 Kirchhoff’s Law<a class="headerlink" href="#kirchhoff-s-law" title="Permalink to this heading">#</a></h3>
+<p><strong>Grey Bodies and Kirchhoff’s Law.</strong> A grey body emittance is one which emits radiation according to</p>
+<div class="math notranslate nohighlight">
+\[F_\text{grey} = \epsilon\,\sigma T^4 \tag{5.21}\]</div>
+<p>where <span class="math notranslate nohighlight">\(\epsilon\)</span> is the fractional emittance (<span class="math notranslate nohighlight">\(\epsilon \le 1\)</span>).</p>
+<p>If collisions between molecules are much more frequent than radiative transitions of a molecule — such is the case at atmospheric temperature and pressure — then we can assume that a local thermodynamic equilibrium exists. In this case, Kirchhoff’s law applies:</p>
+<blockquote>
+<div><p><strong>Kirchhoff’s Law</strong> states that, if at a given wavelength we know how good an emitter a body is, then we also know how good an absorber it is. Kirchhoff’s Law specifies:</p>
+<ul class="simple">
+<li><p>Absorptance <span class="math notranslate nohighlight">\(a = \epsilon\)</span></p></li>
+<li><p>Transmittance <span class="math notranslate nohighlight">\(\mathcal{T} = 1 - \epsilon\)</span></p></li>
+</ul>
+</div></blockquote>
+</section>
+</section>
+<hr class="docutils" />
+<section id="energy-balance-models-of-the-atmosphere">
+<h2>5.2 Energy balance models of the atmosphere<a class="headerlink" href="#energy-balance-models-of-the-atmosphere" title="Permalink to this heading">#</a></h2>
+<section id="id2">
+<h3>Energy balance models of the atmosphere<a class="headerlink" href="#id2" title="Permalink to this heading">#</a></h3>
+<p>We are now in a position to construct a simple energy balance model of the earth-atmosphere system. If the sun is considered to be a black body (a good approximation) then its emittance is given by <span class="math notranslate nohighlight">\(\sigma T_\text{sun}^4\)</span>, where <span class="math notranslate nohighlight">\(T_\text{sun}\)</span> is the surface temperature of the sun.</p>
+<p>This is emitted over a surface area of <span class="math notranslate nohighlight">\(4\pi r_s^2\)</span> giving a total energy of <span class="math notranslate nohighlight">\(4\pi r_s^2\,\sigma T_\text{sun}^4\)</span>.</p>
+<p>The energy of the sun is spread over the surface of a sphere of area <span class="math notranslate nohighlight">\(4\pi r_d^2\)</span> at a distance of <span class="math notranslate nohighlight">\(r_d\)</span>, known as the inverse square law (Fig. 5.17).</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_inverse_square.png" style="width:70%; max-width:700px;" alt="Figure 5.17: Inverse square law.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.17: Inverse square law.</figcaption>
+</figure>
+<p>The irradiance <span class="math notranslate nohighlight">\(F\)</span> (W m<span class="math notranslate nohighlight">\(^{-2}\)</span>) at a distance <span class="math notranslate nohighlight">\(r_d\)</span> is</p>
+<div class="math notranslate nohighlight">
+\[F = \sigma T_\text{sun}^4 \left(\frac{r_s}{r_d}\right)^2 \tag{5.22}\]</div>
+<p>If <span class="math notranslate nohighlight">\(r_d\)</span> corresponds to the distance of separation between the Earth and the Sun, then we define <span class="math notranslate nohighlight">\(S_0 \equiv F\)</span>, called the solar constant.</p>
+</section>
+<section id="solar-constant-s-0">
+<h3>Solar Constant <span class="math notranslate nohighlight">\(S_0\)</span><a class="headerlink" href="#solar-constant-s-0" title="Permalink to this heading">#</a></h3>
+<p><span class="math notranslate nohighlight">\(S_0\)</span>, the average irradiance at the top of the Earth’s atmosphere, is known as the <em>Solar Constant</em>. Measurements from satellites show that <span class="math notranslate nohighlight">\(S_0 \simeq 1370\)</span> W m<span class="math notranslate nohighlight">\(^{-2}\)</span>. The value varies by <span class="math notranslate nohighlight">\(\approx 1\)</span> W m<span class="math notranslate nohighlight">\(^{-2}\)</span> over a solar cycle that has an average length of 11 years.</p>
+<p>Knowing the solar constant we can invert (5.22) to get the surface temperature of the sun:</p>
+<div class="math notranslate nohighlight">
+\[T_\text{sun} = \sqrt[4]{\left(\frac{r_d}{r_s}\right)^2 \frac{S_0}{\sigma}} \tag{5.23}\]</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="c1"># Derive the surface temperature of the Sun from the solar constant</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+
+<span class="n">sigma</span> <span class="o">=</span> <span class="mf">5.67e-8</span>        <span class="c1"># Stefan–Boltzmann  [W m⁻² K⁻⁴]</span>
+<span class="n">S0</span>    <span class="o">=</span> <span class="mf">1370.0</span>         <span class="c1"># Solar constant    [W m⁻²]</span>
+<span class="n">rs</span>    <span class="o">=</span> <span class="mf">6.96e8</span>         <span class="c1"># Solar radius      [m]</span>
+<span class="n">rd</span>    <span class="o">=</span> <span class="mf">1.496e11</span>       <span class="c1"># Earth–Sun distance [m]</span>
+
+<span class="n">T_sun</span> <span class="o">=</span> <span class="p">(</span> <span class="p">(</span><span class="n">rd</span><span class="o">/</span><span class="n">rs</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">S0</span> <span class="o">/</span> <span class="n">sigma</span> <span class="p">)</span><span class="o">**</span><span class="mf">0.25</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Solar constant         S₀  = </span><span class="si">{</span><span class="n">S0</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">  W m⁻²&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Sun radius             rs  = </span><span class="si">{</span><span class="n">rs</span><span class="si">:</span><span class="s1">.3e</span><span class="si">}</span><span class="s1">  m&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Earth–Sun distance     rd  = </span><span class="si">{</span><span class="n">rd</span><span class="si">:</span><span class="s1">.3e</span><span class="si">}</span><span class="s1">  m&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Derived solar temp     T☉  = </span><span class="si">{</span><span class="n">T_sun</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">  K&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Solar constant         S₀  = 1370  W m⁻²
+Sun radius             rs  = 6.960e+08  m
+Earth–Sun distance     rd  = 1.496e+11  m
+Derived solar temp     T☉  = 5780  K
+</pre></div>
+</div>
+</div>
+</div>
+<p>Plugging the values for <span class="math notranslate nohighlight">\(r_s\)</span> and <span class="math notranslate nohighlight">\(r_d\)</span>, we can derive <span class="math notranslate nohighlight">\(T_\text{sun}\)</span> as 5800 K. The energy intercepted by the Earth is (Fig. 5.18) <span class="math notranslate nohighlight">\(S_0\pi r_e^2\)</span>, so that <span class="math notranslate nohighlight">\(F_e\)</span>, the average incident solar radiation on the Earth’s surface, which has a surface area of <span class="math notranslate nohighlight">\(4\pi r_e^2\)</span>, is</p>
+<div class="math notranslate nohighlight">
+\[F_e = \frac{S_0\,\pi r_e^2}{4\pi r_e^2} = \frac{S_0}{4} \tag{5.24}\]</div>
+<p>which has a value of 340 W m<span class="math notranslate nohighlight">\(^{-2}\)</span>.</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_earth_disc.png" style="width:70%; max-width:700px;" alt="Figure 5.18: Shadow area of the Earth — the intercepted solar disc $\pi r_e^2$.">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.18: Shadow area of the Earth — the intercepted solar disc $\pi r_e^2$.</figcaption>
+</figure>
+</section>
+<section id="planetary-albedo">
+<h3>Planetary Albedo<a class="headerlink" href="#planetary-albedo" title="Permalink to this heading">#</a></h3>
+<p>A proportion of this radiation is scattered back to space by clouds, atmospheric gases and the planet’s surface. We thus introduce the parameter <span class="math notranslate nohighlight">\(\alpha_p\)</span> as the planetary albedo, which is defined as</p>
+<div class="math notranslate nohighlight">
+\[\alpha_p = \frac{\text{Reflected solar irradiance (at top of atmosphere)}} {\text{Incident solar irradiance}} \tag{5.25}\]</div>
+<p>Observations from satellites put the Earth albedo at <span class="math notranslate nohighlight">\(\alpha_p \simeq 0.3\)</span>. The Earth’s albedo <span class="math notranslate nohighlight">\(\alpha_p\)</span> is affected by surface properties and locations of clouds (Fig. 5.19). Note that the high albedo locations are places such as:</p>
+<ul class="simple">
+<li><p><strong>Sahara desert:</strong> The sandy surface has a high albedo.</p></li>
+<li><p><strong>Polar regions:</strong> High albedo of snow and ice covered surfaces.</p></li>
+<li><p><strong>Mid-latitudes and deep convective zones in the tropics</strong> (three main monsoon regions, tropical western Pacific) and also stratocumulus regions off the west coasts of Southern Africa and America, especially in the JJA season.</p></li>
+</ul>
+<p>Notice how the high albedo regions change with the seasons as convective regions shift, sea ice melts and also vegetation grows (leafy vegetation has a higher albedo usually compared to bare soils).</p>
+<figure style="text-align:center; margin: 1em 0;">
+<img src="../images/atmos_radn_albedo_hartmann.png" style="width:70%; max-width:700px;" alt="Figure 5.19: Global albedo, annual average and JJA/DJF seasons (from Hartmann 2016).">
+<figcaption style="font-style:italic; font-size:0.9em; margin-top:0.4em;">Figure 5.19: Global albedo, annual average and JJA/DJF seasons (from Hartmann 2016).</figcaption>
+</figure>
+<p>Thus the average irradiance absorbed is <span class="math notranslate nohighlight">\(\frac{S_0}{4}(1 - \alpha_p)\)</span> which is 240 W m<span class="math notranslate nohighlight">\(^{-2}\)</span>.</p>
+</section>
+<section id="effective-emitting-temperature-of-the-earth">
+<h3>Effective Emitting Temperature of the Earth<a class="headerlink" href="#effective-emitting-temperature-of-the-earth" title="Permalink to this heading">#</a></h3>
+<p>The Earth/atmosphere system is assumed to emit to space as a black body at some effective temperature <span class="math notranslate nohighlight">\(T_e\)</span>. Thus the rate of emission per unit area is <span class="math notranslate nohighlight">\(\sigma T_e^4\)</span>. We will assume that there is a long-term balance (i.e. an equilibrium) between absorbed solar and emitted infrared radiation:</p>
+<div class="math notranslate nohighlight">
+\[\frac{S_0}{4}(1 - \alpha_p) = \sigma T_e^4 \tag{5.26}\]</div>
+<p>Thus</p>
+<div class="math notranslate nohighlight">
+\[\boxed{T_e = \sqrt[4]{\frac{S_0}{4\sigma}(1 - \alpha_p)} = 255\,\text{K}} \tag{5.27}\]</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="c1"># Earth&#39;s energy balance — deriving the effective emitting temperature Te</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+
+<span class="n">S0</span>    <span class="o">=</span> <span class="mf">1370.0</span>    <span class="c1"># Solar constant         [W m⁻²]</span>
+<span class="n">alpha</span> <span class="o">=</span> <span class="mf">0.30</span>      <span class="c1"># Planetary albedo</span>
+<span class="n">sigma</span> <span class="o">=</span> <span class="mf">5.67e-8</span>   <span class="c1"># Stefan–Boltzmann const [W m⁻² K⁻⁴]</span>
+
+<span class="n">Fe_incident</span> <span class="o">=</span> <span class="n">S0</span> <span class="o">/</span> <span class="mi">4</span>
+<span class="n">Fe_absorbed</span> <span class="o">=</span> <span class="n">Fe_incident</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">alpha</span><span class="p">)</span>
+<span class="n">Te</span> <span class="o">=</span> <span class="p">(</span><span class="n">Fe_absorbed</span> <span class="o">/</span> <span class="n">sigma</span><span class="p">)</span><span class="o">**</span><span class="mf">0.25</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;─&#39;</span><span class="o">*</span><span class="mi">52</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  Solar constant            S₀      = </span><span class="si">{</span><span class="n">S0</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">  W m⁻²&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  Mean incident irradiance  S₀/4    = </span><span class="si">{</span><span class="n">Fe_incident</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">  W m⁻²&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  Planetary albedo          αp      = </span><span class="si">{</span><span class="n">alpha</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  Mean absorbed irradiance          = </span><span class="si">{</span><span class="n">Fe_absorbed</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">  W m⁻²&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  Effective emitting temp   Te      = </span><span class="si">{</span><span class="n">Te</span><span class="si">:</span><span class="s1">.1f</span><span class="si">}</span><span class="s1">  K&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  Observed surface temp     Ts      ≈ 288  K&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;  Greenhouse warming        ΔT      ≈ </span><span class="si">{</span><span class="mi">288</span><span class="o">-</span><span class="n">Te</span><span class="si">:</span><span class="s1">.1f</span><span class="si">}</span><span class="s1">  K&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;─&#39;</span><span class="o">*</span><span class="mi">52</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>────────────────────────────────────────────────────
+  Solar constant            S₀      = 1370  W m⁻²
+  Mean incident irradiance  S₀/4    = 342  W m⁻²
+  Planetary albedo          αp      = 0.3
+  Mean absorbed irradiance          = 240  W m⁻²
+  Effective emitting temp   Te      = 255.0  K
+  Observed surface temp     Ts      ≈ 288  K
+  Greenhouse warming        ΔT      ≈ 33.0  K
+────────────────────────────────────────────────────
+</pre></div>
+</div>
+</div>
+</div>
+<p>Neglecting the albedo issue, we have two contrasting temperatures of the sun (5800 K) and the Earth (255 K). This is important since the peak wavelengths <span class="math notranslate nohighlight">\(\lambda\)</span> at which energy is emitted is a function of temperature. The Planck function <span class="math notranslate nohighlight">\(L_\lambda\)</span> is shown graphically for the sun and Earth effective emitting temperatures in Fig. 5.20.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="c1"># Figure 5.20 — Planck function for Sun (5800 K) and Earth (255 K)</span>
+<span class="c1"># Log–log axes as in the original figure; interactive slider for comparison</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
+<span class="kn">from</span> <span class="nn">ipywidgets</span> <span class="kn">import</span> <span class="n">interact</span><span class="p">,</span> <span class="n">FloatSlider</span>
+
+<span class="n">h</span>  <span class="o">=</span> <span class="mf">6.626e-34</span><span class="p">;</span> <span class="n">c</span> <span class="o">=</span> <span class="mf">3.0e8</span><span class="p">;</span> <span class="n">kB</span> <span class="o">=</span> <span class="mf">1.381e-23</span>
+
+<span class="k">def</span> <span class="nf">planck_lam</span><span class="p">(</span><span class="n">lam_um</span><span class="p">,</span> <span class="n">T</span><span class="p">):</span>
+    <span class="n">lam_m</span> <span class="o">=</span> <span class="n">lam_um</span> <span class="o">*</span> <span class="mf">1e-6</span>
+    <span class="k">return</span> <span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">h</span><span class="o">*</span><span class="n">c</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">lam_m</span><span class="o">**</span><span class="mi">5</span> <span class="o">*</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">h</span><span class="o">*</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">kB</span><span class="o">*</span><span class="n">lam_m</span><span class="o">*</span><span class="n">T</span><span class="p">))</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span> <span class="o">*</span> <span class="mf">1e-6</span>
+
+<span class="n">lam_wide</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">logspace</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">4000</span><span class="p">)</span>   <span class="c1"># 0.01 µm → 100 µm</span>
+
+<span class="n">T_sun</span>   <span class="o">=</span> <span class="mf">5800.0</span>
+<span class="n">T_earth</span> <span class="o">=</span> <span class="mf">255.0</span>
+
+<span class="k">def</span> <span class="nf">plot_fig520</span><span class="p">(</span><span class="n">T</span><span class="o">=</span><span class="mi">288</span><span class="p">):</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+
+    <span class="c1"># Fixed reference curves — 5800 K and 255 K (the two curves of Fig. 5.20)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">loglog</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">planck_lam</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">T_sun</span><span class="p">),</span>
+              <span class="s1">&#39;k-&#39;</span><span class="p">,</span>  <span class="n">linewidth</span><span class="o">=</span><span class="mf">2.2</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;5800 K  (Sun)&#39;</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">loglog</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">planck_lam</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">T_earth</span><span class="p">),</span>
+              <span class="s1">&#39;k--&#39;</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">2.2</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;255 K  (Earth eff.)&#39;</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+
+    <span class="c1"># Interactive slider curve</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">loglog</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">planck_lam</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">T</span><span class="p">),</span>
+              <span class="n">color</span><span class="o">=</span><span class="s1">&#39;crimson&#39;</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">,</span>
+              <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">T</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1"> K  (slider)&#39;</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+
+    <span class="c1"># Visible-band shading</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">axvspan</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.7</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.13</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;gold&#39;</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Visible (0.4–0.7 µm)&#39;</span><span class="p">)</span>
+
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">&#39;wavelength (microns)&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;$L_\lambda$  (W m$^{-2}$ sr$^{-1}$ µm$^{-1}$)&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;Fig. 5.20 — Planck function: Sun and Earth effective temperatures&#39;</span><span class="p">,</span>
+                 <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">1e-2</span><span class="p">,</span> <span class="mf">1e2</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mf">1e-12</span><span class="p">,</span> <span class="mf">1e9</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">which</span><span class="o">=</span><span class="s1">&#39;both&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.25</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="n">slider_520</span> <span class="o">=</span> <span class="n">FloatSlider</span><span class="p">(</span><span class="n">value</span><span class="o">=</span><span class="mi">288</span><span class="p">,</span> <span class="nb">min</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span> <span class="nb">max</span><span class="o">=</span><span class="mi">6000</span><span class="p">,</span> <span class="n">step</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span>
+                         <span class="n">description</span><span class="o">=</span><span class="s1">&#39;T (K)&#39;</span><span class="p">,</span> <span class="n">continuous_update</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                         <span class="n">style</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;description_width&#39;</span><span class="p">:</span> <span class="s1">&#39;60px&#39;</span><span class="p">})</span>
+<span class="n">interact</span><span class="p">(</span><span class="n">plot_fig520</span><span class="p">,</span> <span class="n">T</span><span class="o">=</span><span class="n">slider_520</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<script type="application/vnd.jupyter.widget-view+json">{"model_id": "ff2ed7b5a51b4b5bbe8cb0a65d246ad7", "version_major": 2, "version_minor": 0}</script></div>
+</div>
+<p>It should be pointed out that the solar radiation energy is not restricted to the visible (0.4 to 0.7 µm); rather 35% of the solar energy received at the Earth is in this band, with 50% in the near-infrared and 15% in the ultra-violet.</p>
+<p>Comparing the normalised curves for <span class="math notranslate nohighlight">\(L_\lambda\)</span>, depicted in Fig. 5.21, it is also clear that the result of the different emitting temperatures is that the radiation from the sun and Earth are in <em>distinct wavelength regions</em> with little overlap.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="c1"># Figure 5.21 — As Fig. 5.20 but normalised, linear y-scale</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
+
+<span class="n">h</span>  <span class="o">=</span> <span class="mf">6.626e-34</span><span class="p">;</span> <span class="n">c</span> <span class="o">=</span> <span class="mf">3.0e8</span><span class="p">;</span> <span class="n">kB</span> <span class="o">=</span> <span class="mf">1.381e-23</span>
+
+<span class="k">def</span> <span class="nf">planck_lam</span><span class="p">(</span><span class="n">lam_um</span><span class="p">,</span> <span class="n">T</span><span class="p">):</span>
+    <span class="n">lam_m</span> <span class="o">=</span> <span class="n">lam_um</span> <span class="o">*</span> <span class="mf">1e-6</span>
+    <span class="k">return</span> <span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">h</span><span class="o">*</span><span class="n">c</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">lam_m</span><span class="o">**</span><span class="mi">5</span> <span class="o">*</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">h</span><span class="o">*</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">kB</span><span class="o">*</span><span class="n">lam_m</span><span class="o">*</span><span class="n">T</span><span class="p">))</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span> <span class="o">*</span> <span class="mf">1e-6</span>
+
+<span class="n">lam_wide</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">logspace</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">4000</span><span class="p">)</span>
+
+<span class="n">T_sun</span>   <span class="o">=</span> <span class="mf">5800.0</span>
+<span class="n">T_earth</span> <span class="o">=</span> <span class="mf">255.0</span>
+
+<span class="n">L_sun</span>   <span class="o">=</span> <span class="n">planck_lam</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">T_sun</span><span class="p">)</span>
+<span class="n">L_earth</span> <span class="o">=</span> <span class="n">planck_lam</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">T_earth</span><span class="p">)</span>
+
+<span class="n">L_sun_norm</span>   <span class="o">=</span> <span class="n">L_sun</span>   <span class="o">/</span> <span class="n">L_sun</span><span class="o">.</span><span class="n">max</span><span class="p">()</span>
+<span class="n">L_earth_norm</span> <span class="o">=</span> <span class="n">L_earth</span> <span class="o">/</span> <span class="n">L_earth</span><span class="o">.</span><span class="n">max</span><span class="p">()</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">semilogx</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">L_sun_norm</span><span class="p">,</span>   <span class="s1">&#39;k-&#39;</span><span class="p">,</span>  <span class="n">linewidth</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;5800 K  (Sun)&#39;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">semilogx</span><span class="p">(</span><span class="n">lam_wide</span><span class="p">,</span> <span class="n">L_earth_norm</span><span class="p">,</span> <span class="s1">&#39;k--&#39;</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;255 K  (Earth eff.)&#39;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axvspan</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.7</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.13</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;gold&#39;</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Visible (0.4–0.7 µm)&#39;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">&#39;wavelength (microns)&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;$L_\lambda$  (normalised)&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;Fig. 5.21 — As Fig. 5.20 but normalised and plotted with a linear y-scale&#39;</span><span class="p">,</span>
+             <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">1e-1</span><span class="p">,</span> <span class="mf">1e2</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.05</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">which</span><span class="o">=</span><span class="s1">&#39;both&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.25</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>We found that <span class="math notranslate nohighlight">\(T_e = 255\)</span> K and yet surface measurements indicate an average global temperature of roughly 288 K. <strong>Q: Why are these so different?</strong> These are different because <span class="math notranslate nohighlight">\(T_e\)</span> is the effective emitting temperature of the <em>whole earth-atmosphere system</em>; this is not the same as the surface temperature. Some gases in the atmosphere are not transparent to infrared radiation emitted by Earth, thus warming the surface relative to <span class="math notranslate nohighlight">\(T_e\)</span> in a process known as the <strong>greenhouse effect</strong>.</p>
+<hr class="docutils" />
+<blockquote>
+<div><p><em>Section 5.3 (Sun and Earth Geometry) is not covered in this notebook.</em></p>
+</div></blockquote>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "adriantompkins/climate-book.git",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./notebooks/part2_poa"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer">
+                  <!-- Previous / next buttons -->
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#radiative-processes">Radiative processes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#definitions-of-the-radiative-field">5.1 Definitions of the radiative field</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#electromagnetic-radiation">Electromagnetic radiation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#electromagnetic-spectrum">Electromagnetic spectrum</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#electro-magnetic-wave">Electro-magnetic wave</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irradiance-f-and-radiant-emittance-e">Irradiance <span class="math notranslate nohighlight">\(F\)</span> and Radiant Emittance <span class="math notranslate nohighlight">\(E\)</span></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solid-angle">5.1.1 Solid angle</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#radiance">Radiance</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irradiance-f-definition">Irradiance <span class="math notranslate nohighlight">\(F\)</span> — Definition</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#isotropic-radiation">Isotropic radiation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#black-body">Black Body</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#planck-function">Planck Function</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">Planck Function</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#wien-s-displacement-law">Wien’s Displacement Law</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stefanboltzmann-law">Stefan–Boltzmann Law</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#kirchhoff-s-law">5.1.2 Kirchhoff’s Law</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#energy-balance-models-of-the-atmosphere">5.2 Energy balance models of the atmosphere</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">Energy balance models of the atmosphere</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solar-constant-s-0">Solar Constant <span class="math notranslate nohighlight">\(S_0\)</span></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#planetary-albedo">Planetary Albedo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#effective-emitting-temperature-of-the-earth">Effective Emitting Temperature of the Earth</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Adrian Tompkins
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  <p class="copyright">
+    
+      © Copyright 2022.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../_static/scripts/bootstrap.js?digest=365ca57ee442770a23c6"></script>
+<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=365ca57ee442770a23c6"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

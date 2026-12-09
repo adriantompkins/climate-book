@@ -2,15 +2,21 @@ format: jb-book
 root: intro
 parts:
 parts:
-  - caption: Thermodynamics and Physics
+  - caption: Course 1: Atmospheric Thermodynamics
     chapters:
       - file: markdown/content_radiation
         sections:
           - file: notebooks/part1_tpa/radn_orbital
+  - caption: Course 2: Physics of the atmosphere
+    chapters:
+      - file: markdown/content_radiation
+      sections:
+          - file: notebooks/part2_poa/POC1-2_SB_Wien.ipynb
+          - file: notebooks/part1_tpa/radn_orbital
           - file: notebooks/part1_tpa/radn_insolation
           - file: notebooks/part1_tpa/radn_radeq
           - file: notebooks/part1_tpa/radn_rce
-      - file: markdown/content_climate_sens
+    - file: markdown/content_climate_sens
         sections:
           - file: notebooks/part1_tpa/clim_daisy_world
           - file: notebooks/part1_tpa/clim_EBM_0D_ice_feedback
@@ -20,7 +26,7 @@ parts:
     chapters:
       - file: markdown/content_clima_data
         sections:
-          - file: notebooks/part2_cda/CDA1_cdo_netcdf
-          - file: notebooks/part2_cda/CDA2_trends_timeseries
-          - file: notebooks/part2_cda/CDA3_breakpoint_analysis
+          - file: notebooks/part3_cda/CDA1_cdo_netcdf
+          - file: notebooks/part3_cda/CDA2_trends_timeseries
+          - file: notebooks/part3_cda/CDA3_breakpoint_analysis
 

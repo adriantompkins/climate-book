@@ -1,12 +1,13 @@
 
+
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="../../" >
+<html lang="en" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
 
     <title>Robust climate projections with simple theories &#8212; Earth System Modelling</title>
   
@@ -14,53 +15,54 @@
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
   </script>
-  <!--
-    this give us a css class that will be invisible only if js is disabled
-  -->
-  <noscript>
-    <style>
-      .pst-js-only { display: none !important; }
-
-    </style>
-  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=365ca57ee442770a23c6" rel="stylesheet" />
+<link href="../../_static/styles/bootstrap.css?digest=365ca57ee442770a23c6" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=365ca57ee442770a23c6" rel="stylesheet" />
 
-    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
-    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=13237357" />
-    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
-    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=d58c46d9" />
   
-  <!-- So that users can add custom icons -->
-  <script src="../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link href="../../_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=365ca57ee442770a23c6" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
 
-    <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
-    <script src="../../_static/doctools.js?v=9a2dae69"></script>
-    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
-    <script src="../../_static/copybutton.js?v=f281be69"></script>
-    <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" href="../../_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=365ca57ee442770a23c6" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=365ca57ee442770a23c6" />
+  <script src="../../_static/vendor/fontawesome/6.1.2/js/all.min.js?digest=365ca57ee442770a23c6"></script>
+
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/clipboard.min.js"></script>
+    <script src="../../_static/copybutton.js"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../../_static/togglebutton.js"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
-    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script src="../../_static/design-tabs.js"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
+const thebe_selector = ".thebe,.cell"
+const thebe_selector_input = "pre"
+const thebe_selector_output = ".output, .cell_output"
+</script>
+    <script async="async" src="../../_static/sphinx-thebe.js"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/part1_tpa/clim_robust_changes';</script>
@@ -68,7 +70,6 @@
     <link rel="search" title="Search" href="../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="" />
   </head>
   
   
@@ -76,16 +77,32 @@
 
   
   
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   
   <div id="pst-scroll-pixel-helper"></div>
-  
-  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
 
   
-  <dialog id="pst-search-dialog">
-    
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+    Back to top
+  </button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          name="__primary"
+          id="__primary"/>
+  <label class="overlay overlay-primary" for="__primary"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          name="__secondary"
+          id="__secondary"/>
+  <label class="overlay overlay-secondary" for="__secondary"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
       method="get">
@@ -93,6 +110,7 @@
   <input type="search"
          class="form-control"
          name="q"
+         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -100,27 +118,16 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form>
-  </dialog>
-
-  <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
-</div>
-
+</form></div>
+  </div>
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
-    </header>
+    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
+    </nav>
   
-
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
       
-      
-      
-        
-      
-      <dialog id="pst-primary-sidebar-modal"></dialog>
-      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+      <div class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -133,9 +140,6 @@
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
         <div class="sidebar-primary-item">
-
-  
-    
   
 
 <a class="navbar-brand logo" href="../../intro.html">
@@ -148,14 +152,7 @@
     <p class="title logo__title">Earth System Modelling</p>
   
 </a></div>
-        <div class="sidebar-primary-item">
-
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
- <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-</button></div>
-        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
         <ul class="nav bd-sidenav bd-sidenav__home-link">
@@ -165,40 +162,27 @@
                 </a>
             </li>
         </ul>
-        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Thermodynamics and Physics</span></p>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Thermodynamics</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_radiation.html">Radiative Transfer</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_radiation.html">Radiative Transfer</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-1"><i class="fa-solid fa-chevron-down"></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="radn_orbital.html">Orbital variations, insolation, and the ice ages</a></li>
 <li class="toctree-l2"><a class="reference internal" href="radn_insolation.html">Insolation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="radn_radeq.html">Radiative Equilibrium</a></li>
 <li class="toctree-l2"><a class="reference internal" href="radn_rce.html">Radiative-Convective Equilibrium</a></li>
 </ul>
-</details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_climate_sens.html">Climate Feedbacks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_climate_sens.html">Climate Feedbacks</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-2"><i class="fa-solid fa-chevron-down"></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="clim_daisy_world.html">Biogeophysical feedbacks: Daisy World</a></li>
 <li class="toctree-l2"><a class="reference internal" href="clim_EBM_0D_ice_feedback.html">Ice albedo feedback in the 0D energy balance model</a></li>
 <li class="toctree-l2"><a class="reference internal" href="clim_EBM_water_vapor.html">Adding water vapor feedback to the grey model of the atmosphere</a></li>
 </ul>
-</details></li>
+</li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Climate Data Analysis</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_clima_data.html">Climate data analysis</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../part2_cda/CDA1_cdo_netcdf.html">CDA1: Manipulating gridded datasets</a></li>
-
-
-
-
-
-<li class="toctree-l2"><a class="reference internal" href="../part2_cda/CDA2_trends_timeseries.html">CDA2: Trend derivation</a></li>
-
-<li class="toctree-l2"><a class="reference internal" href="../part2_cda/CDA3_breakpoint_analysis.html">CDA3: Breakpoint analysis (segmentation analysis)</a></li>
-
-
-
-
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../markdown/content_clima_data.html">Climate data analysis</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-3"><i class="fa-solid fa-chevron-down"></i></label><ul class="simple">
 </ul>
-</details></li>
+</li>
 </ul>
 
     </div>
@@ -207,19 +191,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
-      <div class="sidebar-primary-item">
-<div id="ethical-ad-placement"
-      class="flat"
-      data-ea-publisher="readthedocs"
-      data-ea-type="readthedocs-sidebar"
-      data-ea-manual="true">
-</div></div>
   </div>
+  
+  <div id="rtd-footer-container"></div>
 
 
       </div>
       
-      <main id="main-content" class="bd-main" role="main">
+      <main id="main-content" class="bd-main">
         
         
 
@@ -228,14 +207,14 @@
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article d-print-none">
+              <div class="bd-header-article">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</button></div>
+</label></div>
       
     </div>
   
@@ -260,14 +239,14 @@
       
       <li><a href="https://mybinder.org/v2/gh/adriantompkins/climate-book.git/master?urlpath=tree/notebooks/part1_tpa/clim_robust_changes.ipynb" target="_blank"
    class="btn btn-sm dropdown-item"
-   title="Launch on Binder"
+   title="Launch onBinder"
    data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
 
 <span class="btn__icon-container">
   
-    <img alt="Binder logo" src="../../_static/images/logo_binder.svg">
+    <img src="../../_static/images/logo_binder.svg">
   </span>
 <span class="btn__text-container">Binder</span>
 </a>
@@ -278,14 +257,14 @@
       
       <li><a href="https://colab.research.google.com/github/adriantompkins/climate-book.git/blob/master/notebooks/part1_tpa/clim_robust_changes.ipynb" target="_blank"
    class="btn btn-sm dropdown-item"
-   title="Launch on Colab"
+   title="Launch onColab"
    data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
 
 <span class="btn__icon-container">
   
-    <img alt="Colab logo" src="../../_static/images/logo_colab.png">
+    <img src="../../_static/images/logo_colab.png">
   </span>
 <span class="btn__text-container">Colab</span>
 </a>
@@ -411,7 +390,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  class="btn btn-sm btn-fullscreen-button"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -424,20 +403,26 @@
 </button>
 
 
+<script>
+document.write(`
+  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
+  </button>
+`);
+</script>
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
-
-
-<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<script>
+document.write(`
+  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-</button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  </button>
+`);
+</script>
+<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
-</button>
+</label>
 </div></div>
       
     </div>
@@ -458,7 +443,7 @@
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mean-precipitation-increases">1. Mean precipitation increases</a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mean-precipitation-increases">Mean precipitation increases</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#global-energy-budget">Global energy budget</a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#sign-convention">sign convention</a></li>
 </ul>
@@ -491,10 +476,10 @@
               
                 
 <div id="searchbox"></div>
-                <article class="bd-article">
+                <article class="bd-article" role="main">
                   
   <section class="tex2jax_ignore mathjax_ignore" id="robust-climate-projections-with-simple-theories">
-<h1>Robust climate projections with simple theories<a class="headerlink" href="#robust-climate-projections-with-simple-theories" title="Link to this heading">#</a></h1>
+<h1>Robust climate projections with simple theories<a class="headerlink" href="#robust-climate-projections-with-simple-theories" title="Permalink to this heading">#</a></h1>
 <p>Climate projections have significant uncertainty due to the uncertainty of the representation of subgrid processes such as clouds, leading to a wide range range of ECS (Equilibrium Climate Sensitivity, which we recall is the warming expected in response to a doubling of <span class="math notranslate nohighlight">\(CO_2\)</span>), as seen in this figure from <a class="reference external" href="https://www.ipcc.ch/report/ar6/wg1/">IPCC WG1 report</a> chapter 7. With the new generation of models the sensitivity and uncertainty has even grown.</p>
 <p><img alt="ECS in CMIP5 and CMIP6" src="../../_images/ecs_cmip56.png" /></p>
 <p>Nevertheless, there are certain robust responses that we can predict using simple models and basic understanding of physics that can be tested and evaluated in complex climate models - this enables us to move away from a simple diagnostic assessment of climate output and move towards grounded theories.</p>
@@ -511,12 +496,12 @@
 </ul>
 <p>In this notebook we will discuss the robust reponses of precipitation to warming, with the temperature responses in a follow up part 2 (under construction)</p>
 <section id="mean-precipitation-increases">
-<h2>1. Mean precipitation increases<a class="headerlink" href="#mean-precipitation-increases" title="Link to this heading">#</a></h2>
+<h2>Mean precipitation increases<a class="headerlink" href="#mean-precipitation-increases" title="Permalink to this heading">#</a></h2>
 <p>One might think that precipitation increases in future might be related to the Clausius-Clapeyron equation that determines how the saturation pressure increases with temperature. This would result in a 7% increase for each degree of warming. But as we will see, this is not the case.</p>
 <p>Instead the IPCC states that <strong>global mean precipitation increases by about 1.5% to 2% for every 1C of warming</strong>, much less than CC scaling.  But where does this number come from?</p>
-<p>Well it turns out we can estimate this in a back of the envelope model as  th e global mean precipitation response is actually constrained by atmospheric energetics.</p>
+<p>Well it turns out we can estimate this in a back of the envelope model as  th e global mean precipitation response is constrained by atmospheric energetics.</p>
 <section id="global-energy-budget">
-<h3>Global energy budget<a class="headerlink" href="#global-energy-budget" title="Link to this heading">#</a></h3>
+<h3>Global energy budget<a class="headerlink" href="#global-energy-budget" title="Permalink to this heading">#</a></h3>
 <p>Let’s have a look at the global energy budget for the atmosphere. This is determined by the following equation.</p>
 <div class="math notranslate nohighlight">
 \[ L_v P + S + \dot{Q}_{rad}=0 \]</div>
@@ -528,16 +513,16 @@
 <li><p><span class="math notranslate nohighlight">\(\dot{Q}_{rad}\)</span> is the net radiative <strong>heating</strong> of the atmosphere</p></li>
 </ul>
 <section id="sign-convention">
-<h4>sign convention<a class="headerlink" href="#sign-convention" title="Link to this heading">#</a></h4>
-<p>Here we adopt the sign convection that +ve indicates heating of atmosphere, i.e. <span class="math notranslate nohighlight">\(L_v P\)</span> and <span class="math notranslate nohighlight">\(S\)</span> are positive, whereas \dot{Q}_{rad} is negative as the vertically mass weighted RCE equilibrium state is warmer than that for pure radiative equilibrium as we saw in the first terms course.)</p>
+<h4>sign convention<a class="headerlink" href="#sign-convention" title="Permalink to this heading">#</a></h4>
+<p>Here we adopt the sign convection that +ve indicates heating of atmosphere, i.e. <span class="math notranslate nohighlight">\(L_v P\)</span> and <span class="math notranslate nohighlight">\(S\)</span> are positive, whereas <span class="math notranslate nohighlight">\(\dot{Q}_{rad}\)</span> is negative as the vertically mass weighted RCE equilibrium state is warmer than that for pure radiative equilibrium as we saw in the first terms course.)</p>
 <p>So essentially the RHS describes the net cooling of the atmosphere, which is balances by the net latent heating from phase change i.e. the water source is evaporation from the surface which then falls to earth as precipitation.  Note that this assumes that in a long term equilibrium <span class="math notranslate nohighlight">\(E \approx P\)</span> where <span class="math notranslate nohighlight">\(E\)</span> is the evaporation rate written in terms of mm time<span class="math notranslate nohighlight">\(^{-1}\)</span>, and there is no change in net storage (or that change is very small).</p>
 <details>
 <summary>
 Think about this equation for a moment, there is another assumption that is not accurate.
 </summary> 
 Think about the Latent heat of evaporation $L$, that is the latent heating that results from changing one kg of vapor to the liquid phase.  First of all, this is a weak function of $T$ but this is just a couple of percent and can be safely ignored.  
-<p>But in addition this means that if precipitation falls in the ice phase, one should the latent heat of Fusion instead! <span class="math notranslate nohighlight">\(L_f \approx 2.8e6 \)</span> J kg<span class="math notranslate nohighlight">\(^{-1}\)</span></p>
-<p>Thus the percent error is <span class="math notranslate nohighlight">\((L_f-L_v) f_{ice} / L_v\)</span> where f_{ice} is the global percentage of precipitation that falls to the surface in the ice phase, roughly 5 to 6%.</p>
+<p>But in addition this means that if precipitation falls in the ice phase, one should the latent heat of sublimation instead! <span class="math notranslate nohighlight">\(L_s \approx 2.8e6 \)</span> J kg<span class="math notranslate nohighlight">\(^{-1}\)</span></p>
+<p>Thus the percent error is <span class="math notranslate nohighlight">\((L_s-L_v) f_{ice} / L_v\)</span> where <span class="math notranslate nohighlight">\(f_{ice}\)</span> is the global percentage of precipitation that falls to the surface in the ice phase, roughly 5 to 6%.</p>
 <p>Let’s quickly look at a few lines of code to calculate this (see next box).</p>
 </details>
 <div class="cell docutils container">
@@ -557,7 +542,7 @@ Think about the Latent heat of evaporation $L$, that is the latent heating that 
 </div>
 </div>
 </div>
-<p>As we see, as the fraction <span class="math notranslate nohighlight">\(f_{ice}\)</span> is so small and also <span class="math notranslate nohighlight">\(L_f \sim L_v\)</span> then the overall error is less than one percent and we can also ignore this, or simply incorporate this by using a weighted average value for <span class="math notranslate nohighlight">\(L\)</span>.</p>
+<p>As we see, as the fraction <span class="math notranslate nohighlight">\(f_{ice}\)</span> is so small and also <span class="math notranslate nohighlight">\(L_s \sim L_v\)</span> then the overall error is less than one percent and we can also ignore this, or simply incorporate this by using a weighted average value for <span class="math notranslate nohighlight">\(L\)</span>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">L_e</span><span class="o">=</span> <span class="n">f_ice</span><span class="o">*</span><span class="n">L_f</span> <span class="o">+</span> <span class="p">(</span><span class="mf">1.0</span><span class="o">-</span><span class="n">f_ice</span><span class="p">)</span><span class="o">*</span><span class="n">L_v</span>
@@ -575,7 +560,7 @@ Think about the Latent heat of evaporation $L$, that is the latent heating that 
 </section>
 </section>
 <section id="how-do-these-terms-change">
-<h3>How do these terms change?<a class="headerlink" href="#how-do-these-terms-change" title="Link to this heading">#</a></h3>
+<h3>How do these terms change?<a class="headerlink" href="#how-do-these-terms-change" title="Permalink to this heading">#</a></h3>
 <p>We can rearrange the above energy balance equation in terms of precipitation</p>
 <div class="math notranslate nohighlight">
 \[L_e P = -( S + \dot{Q}_{rad} ) \]</div>
@@ -596,18 +581,18 @@ Think about the Latent heat of evaporation $L$, that is the latent heating that 
 <p>Let’s use climlab to make and estimate!!!</p>
 </section>
 <section id="calculation-with-climlab">
-<h3>Calculation with Climlab<a class="headerlink" href="#calculation-with-climlab" title="Link to this heading">#</a></h3>
+<h3>Calculation with Climlab<a class="headerlink" href="#calculation-with-climlab" title="Permalink to this heading">#</a></h3>
 <p>We will now use climlab to calculate how net radiation changes for each degree of warming. I won’t go through the first few cells as they are lifted straight from the last lecture on water vapor feedback.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">matplotlib</span> inline
-<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">xarray</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">xr</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">metpy.plots</span><span class="w"> </span><span class="kn">import</span> <span class="n">SkewT</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">climlab</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">requests</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
+<span class="kn">import</span> <span class="nn">xarray</span> <span class="k">as</span> <span class="nn">xr</span>
+<span class="kn">from</span> <span class="nn">metpy.plots</span> <span class="kn">import</span> <span class="n">SkewT</span>
+<span class="kn">import</span> <span class="nn">climlab</span>
+<span class="kn">import</span> <span class="nn">requests</span>
+<span class="kn">import</span> <span class="nn">os</span>
 </pre></div>
 </div>
 </div>
@@ -619,7 +604,7 @@ Think about the Latent heat of evaporation $L$, that is the latent heating that 
 <span class="n">files</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;tmean3.nc&quot;</span><span class="p">,</span><span class="s2">&quot;qvmean3.nc&quot;</span><span class="p">]</span>
 <span class="n">target</span><span class="o">=</span><span class="s2">&quot;../data/&quot;</span>
 <span class="k">for</span> <span class="n">file</span> <span class="ow">in</span> <span class="n">files</span><span class="p">:</span>
-    <span class="c1"># 2. Download the file if it doesn&#39;t exist on your disk yet</span>
+    <span class="c1"># Download the file if it doesn&#39;t exist on your disk yet</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">target</span><span class="o">+</span><span class="n">file</span><span class="p">):</span>
         <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Downloading </span><span class="si">{</span><span class="n">file</span><span class="si">}</span><span class="s2">...&quot;</span><span class="p">)</span>
         <span class="n">r</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="o">+</span><span class="n">file</span><span class="p">,</span> <span class="n">stream</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -694,7 +679,7 @@ LW_flux_down[-1]
 LW_flux_up[-1]</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">calculate_column_q</span><span class="p">(</span><span class="n">rcm_model</span><span class="p">):</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">calculate_column_q</span><span class="p">(</span><span class="n">rcm_model</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
 <span class="sd">    Calculates the net atmospheric column radiative heating/cooling rate.</span>
 <span class="sd">    Returns: Q in W/m2 (negative values mean net cooling)</span>
@@ -731,13 +716,15 @@ LW_flux_up[-1]</p>
 <span class="n">rh</span> <span class="o">=</span> <span class="n">q</span><span class="o">/</span><span class="n">qsat</span>
 
 <span class="nb">print</span> <span class="p">(</span><span class="s2">&quot;equilibrium Ts &quot;</span><span class="p">,</span><span class="n">rcm</span><span class="o">.</span><span class="n">Ts</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+<span class="nb">print</span> <span class="p">(</span><span class="s2">&quot;Q_flux_base&quot;</span><span class="p">,</span> <span class="n">Q_flux_base</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Integrating for 1460 steps, 1460.9688 days, or 4 years.
-Total elapsed time is 3.997347513512951 years.
-equilibrium Ts  285.6543391508532
+Total elapsed time is 11.992042540538852 years.
+equilibrium Ts  288.6724069808289
+Q_flux_base -86.98765062979015
 </pre></div>
 </div>
 </div>
@@ -747,7 +734,7 @@ equilibrium Ts  285.6543391508532
 \[ \left( \frac{d\bar{T}}{dt}\right)_{rad} = \frac{g \dot{Q}_{rad}}{p_s c_p}\]</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">get_column_heating_rate_kday</span><span class="p">(</span><span class="n">rcm_model</span><span class="p">):</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">get_column_heating_rate_kday</span><span class="p">(</span><span class="n">rcm_model</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
 <span class="sd">    Converts the column energy flux (W/m2) into a column-integrated mass-weighted </span>
 <span class="sd">    heating rate in K/day using the surface pressure.</span>
@@ -781,7 +768,7 @@ equilibrium Ts  285.6543391508532
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>np.float64(-0.689418406468796)
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>np.float64(-0.7336074057894016)
 </pre></div>
 </div>
 </div>
@@ -810,10 +797,10 @@ equilibrium Ts  285.6543391508532
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>286.6543391508532
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>289.6724069808289
 </pre></div>
 </div>
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Field([286.65433915])
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Field([289.67240698])
 </pre></div>
 </div>
 </div>
@@ -829,37 +816,84 @@ equilibrium Ts  285.6543391508532
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>net cooling :  -0.7114054719226356 -84.35505170662393
-% change 3.189219383691456
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>net cooling :  -0.7559521664502223 -89.63718526974952
+% change 3.045874466980948
 </pre></div>
 </div>
 </div>
 </div>
 </section>
 <section id="what-do-we-see">
-<h3>What do we see?<a class="headerlink" href="#what-do-we-see" title="Link to this heading">#</a></h3>
+<h3>What do we see?<a class="headerlink" href="#what-do-we-see" title="Permalink to this heading">#</a></h3>
 <p>The net cooling rate increases by 3%.  This model is very simple with no clouds so this estimate is essentially a clear sky response which tends to amplify the cooling. Moreover, and perhaps even more important the lapse rate is fixed in this simple model. If you recall discussion in class we said that this is a negative feedback as the upper troposphere warms faster than the lower, increasing emission from a level above the bulk of the column water vapor.  If you perform this test in a full global model with clouds in an AMIP type experiment (I’ll try to process some AMIP runs to show this) then the answer is closer to 2%.</p>
 <p>So to a zero order approximation, the cooling rate increases by 2% and thus the global mean precipitation has to increase by the same amount.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">url</span> <span class="o">=</span> <span class="s2">&quot;http://clima-dods.ictp.it/Users/tompkins/diploma/data/&quot;</span>
+<span class="n">files</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;mon_fluxes_19_fluxes_global_timmean.nc&quot;</span><span class="p">,</span><span class="s2">&quot;mon_fluxes_20_fluxes_global_timmean.nc&quot;</span><span class="p">,</span>
+       <span class="s2">&quot;mon_fluxes_19_temperature_global_timmean.nc&quot;</span><span class="p">,</span><span class="s2">&quot;mon_fluxes_20_temperature_global_timmean.nc&quot;</span><span class="p">]</span>
+<span class="n">target</span><span class="o">=</span><span class="s2">&quot;../data/&quot;</span>
+<span class="k">for</span> <span class="n">file</span> <span class="ow">in</span> <span class="n">files</span><span class="p">:</span>
+    <span class="c1"># Download the file if it doesn&#39;t exist on your disk yet</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">target</span><span class="o">+</span><span class="n">file</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Downloading </span><span class="si">{</span><span class="n">file</span><span class="si">}</span><span class="s2">...&quot;</span><span class="p">)</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="o">+</span><span class="n">file</span><span class="p">,</span> <span class="n">stream</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="n">r</span><span class="o">.</span><span class="n">raise_for_status</span><span class="p">()</span>
+        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">target</span><span class="o">+</span><span class="n">file</span><span class="p">,</span> <span class="s1">&#39;wb&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">chunk</span> <span class="ow">in</span> <span class="n">r</span><span class="o">.</span><span class="n">iter_content</span><span class="p">(</span><span class="n">chunk_size</span><span class="o">=</span><span class="mi">8192</span><span class="p">):</span>
+                <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">chunk</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Download complete.&quot;</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Files present&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Files present
+Files present
+Files present
+Files present
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># new coder </span>
+<span class="n">time_coder</span> <span class="o">=</span> <span class="n">xr</span><span class="o">.</span><span class="n">coders</span><span class="o">.</span><span class="n">CFDatetimeCoder</span><span class="p">(</span><span class="n">use_cftime</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">var</span> <span class="ow">in</span> <span class="p">{</span><span class="s2">&quot;temperature&quot;</span><span class="p">:[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">],</span><span class="s2">&quot;fluxes&quot;</span><span class="p">:[</span><span class="mi">5</span><span class="p">,</span><span class="mi">6</span><span class="p">,</span><span class="mi">7</span><span class="p">]]:</span>
+        <span class="k">for</span> <span class="n">period</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">19</span><span class="p">,</span><span class="mi">20</span><span class="p">]:</span>
+            <span class="nb">print</span> <span class="p">(</span>
+        <span class="c1">#ds = xr.open_dataset(target+&quot;&quot;,decode_times=time_coder)</span>
+        <span class="c1">#Tglobal=ds.air</span>
+        <span class="c1">#ds = xr.open_dataset(target+&quot;qvmean3.nc&quot;,decode_times=time_coder)</span>
+        <span class="c1">#Qglobal=ds.q</span>
+</pre></div>
+</div>
+</div>
+</div>
 </section>
 </section>
 <section id="extreme-precipitation">
-<h2>Extreme Precipitation<a class="headerlink" href="#extreme-precipitation" title="Link to this heading">#</a></h2>
+<h2>Extreme Precipitation<a class="headerlink" href="#extreme-precipitation" title="Permalink to this heading">#</a></h2>
 <p>so that was the <strong>mean</strong> response. We now examine the potential change in precipitation <strong>extremes</strong>.  We  don’t go into details here, but if you want to dig a bit deeper, <a class="reference external" href="https://link.springer.com/article/10.1007/s40641-021-00177-z">there is a beautiful review paper by Neelin et al, 2022</a> that is an excellent starting point.  In that paper they start with the governing equations</p>
 <section id="governing-conservation-equations">
-<h3>Governing Conservation Equations<a class="headerlink" href="#governing-conservation-equations" title="Link to this heading">#</a></h3>
+<h3>Governing Conservation Equations<a class="headerlink" href="#governing-conservation-equations" title="Permalink to this heading">#</a></h3>
 <p>The vertically integrated moisture and thermodynamic energy equations represent the fundamental balances governing atmospheric water vapor and temperature.</p>
 <div class="math notranslate nohighlight">
 \[\hat{x} = \int_{0}^{p_s} \frac{dp}{g}\]</div>
 <p>Where <span class="math notranslate nohighlight">\(\hat{x}\)</span> denotes a mass-weighted vertical integral in pressure coordinates (<span class="math notranslate nohighlight">\(p_s\)</span>: surface pressure, <span class="math notranslate nohighlight">\(g\)</span>: gravity).</p>
 <section id="moisture-conservation">
-<h4>Moisture Conservation<a class="headerlink" href="#moisture-conservation" title="Link to this heading">#</a></h4>
+<h4>Moisture Conservation<a class="headerlink" href="#moisture-conservation" title="Permalink to this heading">#</a></h4>
 <p>Can be expressed in flux form  :
 $<span class="math notranslate nohighlight">\( \frac{\partial \hat{q}}{dt} + \nabla \cdot \widehat{\mathbf{v}q} = E - P \)</span><span class="math notranslate nohighlight">\(
 which can be written in an advective form:
 \)</span><span class="math notranslate nohighlight">\(\partial_t \hat{q} + \widehat{\mathbf{v} \cdot \nabla q} + \widehat{\omega \partial_p q} = E - P \)</span>$</p>
 </section>
 <section id="thermodynamic-energy-balance">
-<h4>Thermodynamic Energy Balance<a class="headerlink" href="#thermodynamic-energy-balance" title="Link to this heading">#</a></h4>
+<h4>Thermodynamic Energy Balance<a class="headerlink" href="#thermodynamic-energy-balance" title="Permalink to this heading">#</a></h4>
 <p><strong>FIX HAT error</strong></p>
 <div class="math notranslate nohighlight">
 \[\partial_t \widehat{c_p T} + \widehat{\mathbf{v} \cdot \nabla c_p T} + \widehat{\omega \partial_p s} = Q_c + F_s \]</div>
@@ -874,7 +908,7 @@ which can be written in an advective form:
 </section>
 </section>
 <section id="leading-order-balances-for-heavy-precipitation">
-<h2>Leading Order Balances for Heavy Precipitation<a class="headerlink" href="#leading-order-balances-for-heavy-precipitation" title="Link to this heading">#</a></h2>
+<h2>Leading Order Balances for Heavy Precipitation<a class="headerlink" href="#leading-order-balances-for-heavy-precipitation" title="Permalink to this heading">#</a></h2>
 <p>Under heavily precipitating conditions (especially in the tropics), storage and evaporation are small and can be neglected. The moisture and energy budgets reduce to simple balance equations:</p>
 <p>First We introduce the convergence <span class="math notranslate nohighlight">\(C\)</span>:
 $<span class="math notranslate nohighlight">\(C = -\nabla \cdot \mathbf{v} = \partial_p \omega\)</span>$</p>
@@ -890,13 +924,13 @@ $<span class="math notranslate nohighlight">\(C = -\nabla \cdot \mathbf{v} = \pa
 <p>leading to the approximate equation for the <span class="math notranslate nohighlight">\(i^{th}\)</span> percentile
 $<span class="math notranslate nohighlight">\(\Delta \hat{q}_i C_i + \hat{q}_i \Delta C_i \approx \Delta P_i \)</span>$</p>
 <section id="thermodynamic-term-delta-hat-q-c">
-<h3>Thermodynamic Term (<span class="math notranslate nohighlight">\(\Delta \hat{q}C\)</span>)<a class="headerlink" href="#thermodynamic-term-delta-hat-q-c" title="Link to this heading">#</a></h3>
+<h3>Thermodynamic Term (<span class="math notranslate nohighlight">\(\Delta \hat{q}C\)</span>)<a class="headerlink" href="#thermodynamic-term-delta-hat-q-c" title="Permalink to this heading">#</a></h3>
 <p>This represents the large-scale, predictable background response to a warming planet.</p>
 <p>As temperatures rise, the atmosphere naturally holds more water vapor according to CC. This scales at roughly 7% per Kelvin of warming according to the Clausius-Clapeyron relation.</p>
 <p>Even if atmospheric circulation and wind patterns (<span class="math notranslate nohighlight">\(C\)</span>) stay exactly the same as they are today, the water vapor increases.  This drives the <em>“wet-get-wetter, dry-get-drier”</em> pattern. Historically wet regions receive more rainfall purely because the baseline moisture supply has increased.</p>
 </section>
 <section id="dynamic-term-hat-q-delta-c">
-<h3>Dynamic Term (<span class="math notranslate nohighlight">\(\hat{q}\Delta C\)</span>)<a class="headerlink" href="#dynamic-term-hat-q-delta-c" title="Link to this heading">#</a></h3>
+<h3>Dynamic Term (<span class="math notranslate nohighlight">\(\hat{q}\Delta C\)</span>)<a class="headerlink" href="#dynamic-term-hat-q-delta-c" title="Permalink to this heading">#</a></h3>
 <p>This represents how <strong>local shifts in atmospheric circulation modify that baseline response</strong>.</p>
 <p>Climate change alters wind patterns, shifts storm tracks, and changes how intensely air converges or diverges (<span class="math notranslate nohighlight">\(\Delta C\)</span>).</p>
 <p>If storm convergence intensifies (<span class="math notranslate nohighlight">\(\Delta C &gt; 0\)</span>), this can lead to an increased import of moisture, this amplifies the CC response and lead to “super-CC” extreme precip increases.</p>
@@ -904,7 +938,7 @@ $<span class="math notranslate nohighlight">\(\Delta \hat{q}_i C_i + \hat{q}_i \
 </section>
 </section>
 <section id="precipation-frequency">
-<h2>Precipation frequency<a class="headerlink" href="#precipation-frequency" title="Link to this heading">#</a></h2>
+<h2>Precipation frequency<a class="headerlink" href="#precipation-frequency" title="Permalink to this heading">#</a></h2>
 <p>So what are the take home messages…</p>
 <ol class="arabic simple">
 <li><p>mean precipitation approximately balances radiative cooling, which increases by roughly 2% for every degree of warming.</p></li>
@@ -942,8 +976,8 @@ $<span class="math notranslate nohighlight">\(\Delta \hat{q}_i C_i + \hat{q}_i \
               
               
               
-                <footer class="prev-next-footer d-print-none">
-                  
+                <footer class="prev-next-footer">
+                  <!-- Previous / next buttons -->
 <div class="prev-next-area">
 </div>
                 </footer>
@@ -952,18 +986,15 @@ $<span class="math notranslate nohighlight">\(\Delta \hat{q}_i C_i + \hat{q}_i \
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
-                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
-
-  <div class="sidebar-secondary-item"><div
-    id="pst-page-navigation-heading-2"
-    class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+  <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mean-precipitation-increases">1. Mean precipitation increases</a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mean-precipitation-increases">Mean precipitation increases</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#global-energy-budget">Global energy budget</a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#sign-convention">sign convention</a></li>
 </ul>
@@ -1008,10 +1039,9 @@ By Adrian Tompkins
   
   <div class="footer-item">
     
-
   <p class="copyright">
     
-      © Copyright 2023.
+      © Copyright 2022.
       <br/>
     
   </p>
@@ -1035,8 +1065,8 @@ By Adrian Tompkins
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script src="../../_static/scripts/bootstrap.js?digest=365ca57ee442770a23c6"></script>
+<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=365ca57ee442770a23c6"></script>
 
   <footer class="bd-footer">
   </footer>
